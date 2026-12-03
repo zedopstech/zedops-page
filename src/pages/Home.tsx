@@ -12,6 +12,8 @@ import HomeZedStory from "@/components/home/HomeZedStory";
 import HomeZedAI from "@/components/home/HomeZedAI";
 import HomeIndustries from "@/components/home/HomeIndustries";
 import HomeCTA from "@/components/home/HomeCTA";
+import HomeMetrics from "@/components/home/HomeMetrics";
+import HomeTestimonials from "@/components/home/HomeTestimonials";
 import Footer from "@/components/Footer";
 
 /**
@@ -31,10 +33,12 @@ export default function Home() {
           with no <main>, and it gives screen-reader users a single skip target
           past the navigation. */}
       <main id="main">
-        {/* Light: hero, problem, stages. Dark: answer, ways of working, Zed AI.
-            Light: tools, industries. Dark: contractors, CTA, footer. */}
+        {/* Light: hero, results, problem, stages. Dark: answer, ways of working, Zed AI.
+            Light: tools, industries, testimonials. Dark: CTA, footer. Results and
+            testimonials only render once they have published entries. */}
         <HomeHero />
         <HomeLogoStrip />
+        <HomeMetrics />
         <HomeChallenges />
         <HomeStages />
         <HomeSolutions />
@@ -44,6 +48,7 @@ export default function Home() {
         <HomeFeatureGrid />
         <HomeMobile />
         <HomeIndustries />
+        <HomeTestimonials />
         <HomeCTA />
       </main>
       <Footer />
