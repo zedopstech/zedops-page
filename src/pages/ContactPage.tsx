@@ -14,6 +14,8 @@ import { contact, offices } from "@/data/contact";
 const topics = ["Book a demo", "Pricing", "Security & IT", "Partnership", "Support", "Something else"];
 const topicFromQuery: Record<string, string> = { demo: "Book a demo", security: "Security & IT", pricing: "Pricing" };
 
+const demoBookingUrl = "https://cal.com/hello-zedops/demo";
+
 const field =
   "mt-1.5 h-11 w-full rounded-md border border-[#DCE3ED] bg-white px-3.5 text-[15px] text-brand-navy placeholder:text-[#677388] outline-none transition-colors focus:border-brand-navy";
 
@@ -62,6 +64,24 @@ export default function ContactPage() {
           title={<>{t("Talk to the team.")} <Muted>{t("Real people, one business day.")}</Muted></>}
           subtitle={t("Demos, pricing, security reviews or partnerships. Your message goes straight to the people building ZedOps.")}
         />
+
+        {form.topic === "Book a demo" && (
+          <Section labelledBy="demo-booking-title">
+            <div className={`py-12 lg:py-16 ${framePad}`}>
+              <h2 id="demo-booking-title" className="text-[22px] font-medium tracking-[-0.025em] text-brand-navy">{t("Pick a time for your demo")}</h2>
+              <p className="mt-2 text-[14px] leading-[1.6] text-[#616D82]">
+                {t("The calendar is provided by Cal.com.")}{" "}
+                <a href={demoBookingUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-brand-navy">{t("Open it in a new tab")}</a>.
+              </p>
+              <iframe
+                src={`${demoBookingUrl}?theme=light`}
+                title={t("Book a demo")}
+                loading="lazy"
+                className="mt-6 h-[720px] w-full rounded-xl border border-[#E3E8F0] bg-white"
+              />
+            </div>
+          </Section>
+        )}
 
         <Section tone="mist" labelledBy="contact-form-title">
           <div className="grid lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
