@@ -46,27 +46,38 @@ We use your data only where the law allows: to perform a contract with you or yo
     body: `Zed AI works only on data the requesting user is allowed to see. We do not use your project data to train shared AI models. Enterprise customers can connect their own AI provider account so that requests are processed under their own agreement with that provider.`,
   },
   {
-    title: "6. Where data is stored",
-    body: `Data is hosted on Amazon Web Services in the United States by default. Enterprise customers can ask for a specific hosting region during onboarding.
+    title: "6. Mobile app",
+    body: `The ZedOps mobile app asks for these permissions only to run the feature named. You can refuse or withdraw them in your phone settings.
 
-Each organisation has its own dedicated database in a private network. Data is encrypted at rest (AES-256) and in transit (TLS 1.3).`,
+• Location: read when you check in or out, to record where you were and verify you are on site. The app does not track your location in the background
+• Camera and photos: to attach photos and files to site records, and to set your profile picture
+• Microphone: to record what you say when you use voice input with Zed. The recording is sent to our servers and our AI provider to turn it into text
+• Fingerprint or face unlock: checked by your phone to lock the app. We never receive your biometric data
+• Notifications: we store a push token for your device and use Google Firebase Cloud Messaging to deliver alerts
+• Maps: map images are loaded from our map provider, which receives your IP address and the area shown`,
   },
   {
-    title: "7. International transfers",
+    title: "7. Where data is stored",
+    body: `The ZedOps application and databases run on Hostinger servers in Mumbai, India. Uploaded files and backups are stored with Cloudflare R2. Enterprise customers can ask for a specific hosting region during onboarding.
+
+Each organisation has its own dedicated database, which is not exposed to the public internet. Data is encrypted in transit (TLS), and files and backups held in Cloudflare R2 are encrypted at rest.`,
+  },
+  {
+    title: "8. International transfers",
     body: `Our product and engineering team is based in India and may access data where needed to build, maintain and support the Service. That access is limited to what each role needs.
 
 Where personal data moves outside the country it was collected in, we use the safeguards the applicable law requires, such as contractual protections with our group companies and service providers, and we transfer only what is needed.`,
   },
   {
-    title: "8. Who we share it with",
+    title: "9. Who we share it with",
     body: `We share personal data only with service providers that help us run ZedOps (for example hosting, email and analytics), under contracts that require them to protect it, and with authorities where the law requires it. Each provider receives only what it needs.`,
   },
   {
-    title: "9. How long we keep it",
+    title: "10. How long we keep it",
     body: `We keep account data while your organisation’s account is active. After it closes, data stays read-only for 90 days so it can be exported, then it is deleted. Enquiry data is kept for up to 24 months unless you ask us to delete it sooner.`,
   },
   {
-    title: "10. Your rights",
+    title: "11. Your rights",
     body: `Depending on where you are, you can ask to:
 • Access the personal data we hold about you
 • Correct or complete it
@@ -77,7 +88,7 @@ Where personal data moves outside the country it was collected in, we use the sa
 Email privacy@zedops.com and we will respond within 30 days. You can also complain to your data protection regulator, such as the UAE Data Office or the Saudi Data & AI Authority (SDAIA).`,
   },
   {
-    title: "11. Cookies and analytics",
+    title: "12. Cookies and analytics",
     body: `We use essential browser storage to run the website and platform. We do not use advertising cookies.
 
 We use Google Analytics to understand which pages are useful. It stays off until you accept it in the cookie banner; if you decline, nothing is sent. When enabled, IP addresses are anonymised and advertising features are switched off.
@@ -85,7 +96,7 @@ We use Google Analytics to understand which pages are useful. It stays off until
 Use "Cookie settings" in the footer to change your choice at any time.`,
   },
   {
-    title: "12. Changes",
+    title: "13. Changes",
     body: `We may update this policy. We will change the date above and, for material changes, tell customers by email.`,
   },
 ];
@@ -101,7 +112,7 @@ export default function PrivacyPage() {
     <div className="min-h-screen overflow-x-clip bg-white text-brand-navy">
       <Navbar />
       <main id="main">
-        <PageHero pill={t("Legal")} PillIcon={Shield} title={t("Privacy Policy")} subtitle={t("Last updated: September 2026")} />
+        <PageHero pill={t("Legal")} PillIcon={Shield} title={t("Privacy Policy")} subtitle={t("Last updated: December 2026")} />
         <LegalContent sections={sections} email="privacy@zedops.com" />
       </main>
       <Footer />
