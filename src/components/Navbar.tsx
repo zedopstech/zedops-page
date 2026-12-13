@@ -138,7 +138,7 @@ export default function Navbar() {
 
             <div className="ms-auto hidden items-center gap-2 ps-4 xl:flex" onMouseEnter={() => setActiveDropdown(null)}>
               <LocalA
-                href="#"
+                href="https://app.zedops.com/login"
                 className={`inline-flex h-10 items-center whitespace-nowrap rounded-lg border px-2.5 text-[14px]  font-medium transition-colors ${
                   dark ? "border-white/20 text-white hover:border-white/40" : "border-transparent text-[#3D4F6E] hover:text-brand-navy"
                 }`}
@@ -209,7 +209,7 @@ export default function Navbar() {
                 {t("Request a demo")}
               </TicketButton>
               <LocalA
-                href="#"
+                href="https://app.zedops.com/login"
                 className="flex h-10 items-center justify-center rounded-lg border border-[#C9D2DF] text-[15px] font-semibold text-brand-navy"
               >
                 {t("Log in")}
