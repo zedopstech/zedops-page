@@ -60,7 +60,7 @@ export default function GCPage() {
   useSEO({
     title: "ZedOps for General Contractors",
     description:
-      "Connect schedule, site execution, submittals and punch in one project record instead of reconciling five tools.",
+      "Connect schedule, site execution, materials and punch in one project record instead of reconciling five tools.",
   });
 
   return (

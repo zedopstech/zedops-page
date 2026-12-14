@@ -106,6 +106,7 @@ in-app navigation.
 | `VITE_SITE_URL` | `https://zedops.com` | Canonical origin, OG URLs and sitemap host. Set per environment so staging never advertises production URLs. |
 | `VITE_GA_ID` | unset | Google Analytics 4 measurement ID (e.g. `G-XXXXXXXXXX`). Injected by a Vite plugin at build time, so the ID is never committed. **Unset means the site ships with no analytics at all** - verify it is set in the deploy config or GA will silently not fire. |
 | `VITE_LEADS_API_URL` | Strapi default in `src/lib/leads.ts` | Base URL of the Strapi CMS (`zedops-kb-api`) that receives the contact, early-access and roadmap forms. Only set it to point a preview at a non-production CMS. |
+| `VITE_LEADS_V2` | unset | Set to `1` once the Strapi lead schema accepts the v2 fields (product interest, job title, requirement, campaign, landing page, gclid) and the `demo` / `campaign` / `enterprise` form types. Unset, new forms are sent as `contact` leads with those details in `message`. |
 
 ## Deployment
 

@@ -1,8 +1,9 @@
 import { LocalA } from "@/components/LocalLink";
 import { useI18n } from "@/i18n";
 import { useState, type ChangeEvent, type FormEvent } from "react";
-import { AnimatePresence, motion } from "framer-motion";
-import { ArrowRight, CheckCircle2, Minus, Plus, Rocket, Users, Zap } from "lucide-react";
+import { motion } from "framer-motion";
+import { FaqEntry as Faq } from "@/components/shared/Faq";
+import { ArrowRight, CheckCircle2, Rocket, Users, Zap } from "lucide-react";
 import { FormError, Honeypot, SubmitButton, useLeadForm } from "@/components/forms/useLeadForm";
 import { useSEO } from "@/hooks/useSEO";
 import { useIsMobile } from "@/hooks/use-mobile";
@@ -39,27 +40,6 @@ const faqs = [
 const field =
   "mt-1.5 h-11 w-full rounded-md border border-[#DCE3ED] bg-white px-3.5 text-[15px] text-brand-navy placeholder:text-[#677388] outline-none transition-colors focus:border-brand-navy";
 
-function Faq({ q, a }: { q: string; a: string }) {
-  const { t } = useI18n();
-  const [open, setOpen] = useState(false);
-  return (
-    <div className="border-b border-[#E3E8F0]">
-      <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} className="flex w-full items-center justify-between gap-6 py-5 text-start">
-        <span className="text-[17px] font-medium tracking-[-0.01em] text-brand-navy">{t(q)}</span>
-        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-[#E3E8F0] text-brand-navy">
-          {open ? <Minus size={14} aria-hidden /> : <Plus size={14} aria-hidden />}
-        </span>
-      </button>
-      <AnimatePresence initial={false}>
-        {open ? (
-          <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.25 }} className="overflow-hidden">
-            <p className="max-w-2xl pb-5 text-[15.5px] leading-[1.6] text-[#5E6C84]">{t(a)}</p>
-          </motion.div>
-        ) : null}
-      </AnimatePresence>
-    </div>
-  );
-}
 
 export default function EarlyAccessPage() {
   const { t } = useI18n();
@@ -138,7 +118,7 @@ export default function EarlyAccessPage() {
                   <LocalA href="/" className="mt-8 inline-flex items-center gap-1.5 text-[15px] font-medium text-brand-navy">{t("Back to home")} <ArrowRight size={15} aria-hidden /></LocalA>
                 </motion.div>
               ) : (
-                <form onSubmit={onSubmit} aria-labelledby="ea-form-title" className="relative">
+                <form onSubmit={onSubmit} onFocus={lead.markStarted} aria-labelledby="ea-form-title" className="relative">
                   <Honeypot inputRef={lead.honeypot} />
                   <h2 id="ea-form-title" className="text-[22px] font-medium tracking-[-0.025em] text-brand-navy">{t("Apply for early access")}</h2>
                   <div className="mt-6 grid gap-5 sm:grid-cols-2">

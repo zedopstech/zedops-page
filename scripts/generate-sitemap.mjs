@@ -53,7 +53,8 @@ const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, 
 // One <url> per route per language, each listing every alternate (itself included) plus
 // x-default -> English. Only indexed languages (src/config/seoLangs.json) are listed; a route with
 // fewer than two indexed versions has no alternates.
-const all = routes();
+// Pages kept out of the index (campaign landing pages) never go in the sitemap.
+const all = routes().filter((r) => !r.noindex && r.sitemap !== false);
 const urls = all
   .flatMap((r) =>
     indexedLangsOf(r).map((lang) => {

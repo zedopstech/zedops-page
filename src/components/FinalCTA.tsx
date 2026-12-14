@@ -16,8 +16,8 @@ export type FinalCTAProps = {
 export default function FinalCTA({ title, body, primary, secondary }: FinalCTAProps) {
   const isMobile = useIsMobile();
   const { t } = useI18n();
-  const p = primary ?? { label: "Request a demo", href: "/early-access" };
-  const sc = secondary ?? { label: "Talk to our team", href: "/contact?topic=demo" };
+  const p = primary ?? { label: "Book a demo", href: "/demo" };
+  const sc = secondary ?? { label: "Contact sales", href: "/contact?topic=sales" };
   return (
     <ModuleClosingCta
       isMobile={isMobile}

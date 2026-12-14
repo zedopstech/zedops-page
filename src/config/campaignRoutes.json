@@ -1,0 +1,45 @@
+{
+  "$comment": "Campaign landing pages (/lp/<slug>). Head copy here is shared by src/data/campaigns.ts and scripts/lib/routes.mjs. Campaigns are noindex unless indexable is true; langs lists the languages the page is published in.",
+  "campaigns": [
+    {
+      "slug": "supply-chain-mep",
+      "suite": "supply-chain",
+      "title": "Supply Chain Management for MEP Contractors – ZedOps",
+      "description": "Material requests, RFQs, purchase orders, goods receipt and stock across every MEP site, with approvals on one record.",
+      "langs": ["en", "ar"],
+      "indexable": false
+    },
+    {
+      "slug": "procurement-saudi-arabia",
+      "suite": "supply-chain",
+      "title": "Procurement Management for Contractors in Saudi Arabia – ZedOps",
+      "description": "Run requests, RFQs, vendor quotations and purchase orders for your Saudi projects on one connected procurement record.",
+      "langs": ["en", "ar"],
+      "indexable": false
+    },
+    {
+      "slug": "site-execution",
+      "suite": "site-execution",
+      "title": "Site Execution Management for Construction Teams – ZedOps",
+      "description": "Schedules, daily logs, attendance, inspections and snags across every site, from the office or the mobile app.",
+      "langs": ["en", "ar"],
+      "indexable": false
+    },
+    {
+      "slug": "estimation-takeoff",
+      "suite": "pre-construction",
+      "title": "Construction Estimation and Takeoff Software – ZedOps",
+      "description": "Measure drawings, price the BOQ on your own rates and issue the proposal from the same estimate.",
+      "langs": ["en", "ar"],
+      "indexable": false
+    },
+    {
+      "slug": "cost-control",
+      "suite": "financial-control",
+      "title": "Construction Cost and Financial Control – ZedOps",
+      "description": "Budgets from the estimate, committed cost from purchase orders, and payment requests and invoices by cost code.",
+      "langs": ["en", "ar"],
+      "indexable": false
+    }
+  ]
+}

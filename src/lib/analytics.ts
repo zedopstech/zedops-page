@@ -92,3 +92,96 @@ export function trackPageView(path: string): void {
     page_title: document.title,
   });
 }
+
+/**
+ * Conversion events. See docs/ANALYTICS-EVENTS.md for the full specification.
+ *
+ * Only allow-listed parameters are ever sent, and only after consent: an event fired
+ * before the visitor opts in is dropped, not queued. Names, emails, phone numbers and
+ * free text must never reach GA4, so anything outside PARAM_KEYS is discarded here
+ * rather than trusting every call site.
+ */
+export type AnalyticsEvent =
+  | "product_view"
+  | "cta_click"
+  | "demo_booking_started"
+  | "demo_booking_completed"
+  | "lead_form_started"
+  | "generate_lead"
+  | "lead_form_error"
+  | "product_video_started"
+  | "product_video_completed"
+  | "brochure_download"
+  | "enterprise_interest";
+
+const PARAM_KEYS = [
+  "product_suite",
+  "page_type",
+  "campaign_name",
+  "campaign_source",
+  "cta_location",
+  "cta_target",
+  "form_type",
+  "country",
+  "error_type",
+  "video_id",
+  "asset_id",
+] as const;
+
+export type AnalyticsParams = Partial<Record<(typeof PARAM_KEYS)[number], string>>;
+
+/** Keep allow-listed keys with short string values; everything else is dropped. */
+export function sanitizeParams(params: AnalyticsParams = {}): AnalyticsParams {
+  const out: AnalyticsParams = {};
+  for (const key of PARAM_KEYS) {
+    const value = params[key];
+    if (typeof value === "string" && value && !value.includes("@")) out[key] = value.slice(0, 100);
+  }
+  return out;
+}
+
+/** Send a conversion event. A no-op until analytics has loaded with consent. */
+export function trackEvent(name: AnalyticsEvent, params?: AnalyticsParams): boolean {
+  if (!loaded || typeof window === "undefined" || !window.gtag) return false;
+  window.gtag("event", name, sanitizeParams(params));
+  return true;
+}
+
+const ONCE_KEY = "zedops.events.v1";
+
+/**
+ * Send an event at most once per tab session for `key` (e.g. a booking uid), so a
+ * re-render, a second callback or a reload cannot double-count a conversion.
+ * The key is only recorded when the event was actually sent.
+ */
+export function trackEventOnce(key: string, name: AnalyticsEvent, params?: AnalyticsParams): boolean {
+  let seen: string[] = [];
+  try {
+    seen = JSON.parse(sessionStorage.getItem(ONCE_KEY) ?? "[]") as string[];
+  } catch {
+    /* storage blocked: fall back to sending, which may double-count on reload only */
+  }
+  const id = `${name}:${key}`;
+  if (seen.includes(id)) return false;
+  const sent = trackEvent(name, params);
+  if (sent) {
+    try {
+      sessionStorage.setItem(ONCE_KEY, JSON.stringify([...seen, id].slice(-200)));
+    } catch {
+      /* ignore */
+    }
+  }
+  return sent;
+}
+
+/**
+ * Report a CTA click. `location` names where the button sits (e.g. "home_hero"), `href`
+ * is its destination. Enterprise CTAs also count as `enterprise_interest`.
+ */
+export function trackCta(location: string, href: string, suite?: string): void {
+  const params: AnalyticsParams = { cta_location: location, cta_target: href.split("#")[0], product_suite: suite };
+  trackEvent("cta_click", params);
+  if (suite === "enterprise" || /[?&]suite=enterprise\b/.test(href)) {
+    trackEventOnce("enterprise", "enterprise_interest", { cta_location: location });
+  }
+}

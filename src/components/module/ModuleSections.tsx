@@ -45,6 +45,11 @@ export function ModuleHero({
   product,
   capabilitiesId,
   productCaption,
+  tag = "Platform",
+  breadcrumb,
+  primary = { label: "Book a demo", href: "/demo" },
+  track = "module_hero",
+  suite,
 }: {
   isMobile: boolean;
   eyebrow: string;
@@ -53,14 +58,23 @@ export function ModuleHero({
   product: ReactNode;
   capabilitiesId: string;
   productCaption?: string;
+  /** Short tag in the eyebrow chip: "Platform" on module pages, the suite code on product pages. */
+  tag?: string;
+  /** Optional trail drawn above the eyebrow (product and module pages). */
+  breadcrumb?: ReactNode;
+  primary?: { label: string; href: string };
+  /** cta_location for analytics. */
+  track?: string;
+  suite?: string;
 }) {
   return (
     <section className="relative bg-white">
       <div className={`relative mx-auto max-w-[1200px] pt-[140px] pb-14 sm:pt-[152px] lg:border-x lg:border-[#E8ECF2] lg:pb-16 ${framePad}`}>
         <div className="grid gap-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:items-end lg:gap-14">
           <div>
+            {breadcrumb ? <div className="mb-5">{breadcrumb}</div> : null}
             <motion.div initial={false} className="mb-6">
-              <Eyebrow tag={t("Platform")}>{t(eyebrow)}</Eyebrow>
+              <Eyebrow tag={t(tag)}>{t(eyebrow)}</Eyebrow>
             </motion.div>
             <motion.h1
               initial={false}
@@ -72,7 +86,9 @@ export function ModuleHero({
           <motion.div initial={false} className="lg:pb-1.5">
             <p className="max-w-md text-[16px] leading-[1.6] text-[#4D5E77] sm:text-[17px]">{tx(body)}</p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <TicketButton href="/early-access">{t("Request a demo")}</TicketButton>
+              <TicketButton href={primary.href} track={track} suite={suite}>
+                {t(primary.label)}
+              </TicketButton>
               <GhostButton href={`#${capabilitiesId}`} icon={ArrowRight}>
                 {t("Explore capabilities")}
               </GhostButton>
@@ -373,6 +389,8 @@ export function ModuleClosingCta({
   primary,
   secondary,
   secondaryIcon = CalendarDays,
+  track = "closing_cta",
+  suite,
 }: {
   isMobile: boolean;
   id: string;
@@ -382,6 +400,9 @@ export function ModuleClosingCta({
   primary?: { label: string; href: string };
   secondary?: { label: string; href: string };
   secondaryIcon?: LucideIcon;
+  /** cta_location for analytics. */
+  track?: string;
+  suite?: string;
 }) {
   return (
     <Section tone="navy" labelledBy={id}>
@@ -395,11 +416,11 @@ export function ModuleClosingCta({
         <div className="lg:pb-2">
           <p className="max-w-sm text-[16px] leading-[1.6] text-white/60">{t(body)}</p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <TicketButton href={primary?.href ?? "/early-access"} variant="white">
-              {t(primary?.label ?? "Request a demo")}
+            <TicketButton href={primary?.href ?? "/demo"} variant="white" track={track} suite={suite}>
+              {t(primary?.label ?? "Book a demo")}
             </TicketButton>
-            <GhostButton href={secondary?.href ?? "/contact?topic=demo"} icon={secondaryIcon} tone="dark">
-              {t(secondary?.label ?? "Talk to our team")}
+            <GhostButton href={secondary?.href ?? "/contact?topic=sales"} icon={secondaryIcon} tone="dark" track={track} suite={suite}>
+              {t(secondary?.label ?? "Contact sales")}
             </GhostButton>
           </div>
         </div>

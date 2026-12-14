@@ -1,4 +1,5 @@
 import { LocalA } from "@/components/LocalLink";
+import { trackCta } from "@/lib/analytics";
 /**
  * ZedOps design system. Calm, product-led SaaS layout (Geist, medium-weight two-tone
  * headlines, white + one mist surface) expressed in blueprint language:
@@ -149,12 +150,18 @@ export function TicketButton({
   variant = "navy",
   className = "",
   full = false,
+  track,
+  suite,
 }: {
   href: string;
   children: ReactNode;
   variant?: "navy" | "orange" | "white";
   className?: string;
   full?: boolean;
+  /** CTA location for the `cta_click` analytics event (e.g. "home_hero"). Omit to not track. */
+  track?: string;
+  /** Product suite id for the event, when the CTA belongs to one. */
+  suite?: string;
 }) {
   const v = {
     navy: {
@@ -173,6 +180,7 @@ export function TicketButton({
   return (
     <LocalA
       href={href}
+      onClick={track ? () => trackCta(track, href, suite) : undefined}
       className={`group inline-flex h-10 items-stretch gap-[3px] text-[15px] font-medium ${full ? "w-full" : ""} ${className}`}
     >
       <span
@@ -200,15 +208,21 @@ export function GhostButton({
   children,
   icon: Icon,
   tone = "light",
+  track,
+  suite,
 }: {
   href: string;
   children: ReactNode;
   icon?: LucideIcon;
   tone?: "light" | "dark";
+  /** CTA location for the `cta_click` analytics event. Omit to not track. */
+  track?: string;
+  suite?: string;
 }) {
   return (
     <LocalA
       href={href}
+      onClick={track ? () => trackCta(track, href, suite) : undefined}
       className={`inline-flex h-10 items-center gap-2 rounded-lg border px-4 text-[15px] font-medium transition-colors ${
         tone === "dark"
           ? "border-white/30 text-white hover:border-white/60 hover:bg-white/5"

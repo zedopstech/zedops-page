@@ -131,13 +131,27 @@ function moduleMeta() {
 }
 
 /**
- * @typedef {{path:string,title:string,description:string,langs:string[],priority:number,changefreq:string,type:"website"|"article",image?:string,noindex?:boolean,jsonLd?:object,source:string,lastmod?:string}} RouteMeta
+ * Product pages (/products and /products/<id>) read their head copy from the same JSON the
+ * client's useSEO uses (src/config/productRoutes.json), so the two cannot drift.
+ */
+export const PRODUCT_ROUTES = JSON.parse(readFileSync(path.join(ROOT, "src/config/productRoutes.json"), "utf8"));
+
+/**
+ * Campaign landing pages (/lp/<slug>). Read from src/config/campaignRoutes.json. They are
+ * prerendered but kept out of the index by default (`noindex, follow`), out of the sitemap and
+ * out of hreflang sets, because their copy overlaps the product pages by design. A campaign can
+ * opt in with `"indexable": true`.
+ */
+export const CAMPAIGN_ROUTES = JSON.parse(readFileSync(path.join(ROOT, "src/config/campaignRoutes.json"), "utf8"));
+
+/**
+ * @typedef {{path:string,title:string,description:string,langs:string[],priority:number,changefreq:string,type:"website"|"article",image?:string,noindex?:boolean,robots?:string,sitemap?:boolean,jsonLd?:object,source:string,lastmod?:string}} RouteMeta
  */
 
 /** @type {RouteMeta[]} */
 const STATIC = [
-  ["/", "ZedOps – MEP Operations & Field Execution",
-    "ZedOps for mechanical, electrical, and plumbing contractors: connect schedule to tasks, daily logs to follow-ups, inspections and punch to closeout work, with AI where you need it.",
+  ["/", "ZedOps – Construction Management Platform for MEP & EPC Contractors",
+    "One platform for every stage of construction execution: pre-construction, supply chain, site execution and financial control, built for MEP and EPC contractors.",
     1.0, "weekly", "src/pages/Home.tsx"],
   ["/solutions", "Platform – ZedOps",
     "One place for the work behind every project: scheduling, site execution, materials, quality and closeout, connected instead of scattered across tools.",
@@ -164,7 +178,7 @@ const STATIC = [
     "ZedOps is built for teams running live construction work: general contractors, owners, project managers and consultants.",
     0.8, "monthly", "src/pages/WhoWeServePage.tsx"],
   ["/who-we-serve/general-contractors", "ZedOps for General Contractors",
-    "Connect schedule, site execution, submittals and punch in one project record instead of reconciling five tools.",
+    "Connect schedule, site execution, materials and punch in one project record instead of reconciling five tools.",
     0.7, "monthly", "src/pages/personas/GCPage.tsx"],
   ["/who-we-serve/owners", "ZedOps for Owners & Developers",
     "Portfolio oversight without the patchwork. See cost, schedule and quality drift across every project from one view.",
@@ -217,6 +231,71 @@ export function routes() {
       priority: 0.8, changefreq: "monthly", type: "website",
       langs: LANGS.map((l) => l.code),
       source: "src/data/platformFeatures.ts",
+    });
+  }
+
+  const allLangs = LANGS.map((l) => l.code);
+  out.push({
+    path: PRODUCT_ROUTES.hub.path,
+    title: PRODUCT_ROUTES.hub.title,
+    description: PRODUCT_ROUTES.hub.description,
+    priority: 0.9, changefreq: "monthly", type: "website",
+    langs: allLangs,
+    // Copy comes from productRoutes.json via productsHubSeo, so check:seo has no literal to compare.
+    source: "src/data/productSuites.ts",
+  });
+  for (const page of PRODUCT_ROUTES.pages) {
+    out.push({
+      path: `${PRODUCT_ROUTES.hub.path}/${page.id}`,
+      title: page.title,
+      description: page.description,
+      priority: 0.9, changefreq: "monthly", type: "website",
+      langs: allLangs,
+      source: "src/data/productSuites.ts",
+      jsonLd: [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          name: page.code === "Enterprise" ? "ZedOps Enterprise" : `ZedOps ${page.code}`,
+          applicationCategory: "BusinessApplication",
+          operatingSystem: "Web, iOS, Android",
+          description: page.description,
+          url: pageUrl(`${PRODUCT_ROUTES.hub.path}/${page.id}`),
+          publisher: { "@id": `${SITE_URL}/#organization` },
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: pageUrl("/") },
+            { "@type": "ListItem", position: 2, name: "Products", item: pageUrl(PRODUCT_ROUTES.hub.path) },
+            { "@type": "ListItem", position: 3, name: page.code, item: pageUrl(`${PRODUCT_ROUTES.hub.path}/${page.id}`) },
+          ],
+        },
+      ],
+    });
+  }
+
+  out.push({
+    path: "/demo",
+    title: "Book a Demo – ZedOps",
+    description: "Book a live ZedOps demo for your team. Choose the product suites you want to see and pick a time that suits you.",
+    priority: 0.9, changefreq: "monthly", type: "website",
+    langs: allLangs,
+    source: "src/pages/DemoPage.tsx",
+  });
+
+  for (const c of CAMPAIGN_ROUTES.campaigns) {
+    out.push({
+      path: `/lp/${c.slug}`,
+      title: c.title,
+      description: c.description,
+      priority: 0.3, changefreq: "monthly", type: "website",
+      langs: c.langs ?? ["en"],
+      noindex: !c.indexable,
+      robots: c.indexable ? undefined : "noindex, follow",
+      sitemap: Boolean(c.indexable),
+      source: "src/config/campaignRoutes.json",
     });
   }
 

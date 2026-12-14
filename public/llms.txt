@@ -1,13 +1,13 @@
 # ZedOps
 
-> ZedOps is an AI platform for mechanical, electrical, and plumbing (MEP)
-> construction execution. It connects schedule, field work, materials, cost
-> control, and quality in one project record, so teams can see what needs
-> attention and decide what to do next.
+> ZedOps is a modular construction management platform for MEP and EPC
+> contractors. Four product suites (Pre-Construction, Supply Chain, Site
+> Execution and Financial Control) share one project record, with Zed AI working
+> on the same data.
 
-ZedOps is aimed at MEP contractors, general contractors, owners and developers,
-project managers, and consultants running live construction work. Early access is
-by application.
+ZedOps is aimed at MEP and EPC contractors, general contractors, owners and
+developers, project managers, and consultants running live construction work.
+Demos are booked at https://zedops.com/demo/.
 
 ## Languages
 
@@ -15,9 +15,23 @@ The site is published in English (https://zedops.com/), Arabic (/ar/), French (/
 and Turkish (/tr/). Every page except individual blog posts exists under each language prefix, for
 example https://zedops.com/ar/platform/module/finance/. Blog posts are English only.
 
+## Products
+
+ZedOps is one platform with four product suites that follow the construction lifecycle
+(Estimate, Procure, Execute, Control). Each suite can be adopted on its own or together; every
+suite runs on Zed Core (directory, projects, roles, approvals, settings).
+
+- [All products](https://zedops.com/products/)
+- [Zed-PC Pre-Construction](https://zedops.com/products/pre-construction/): takeoff, estimation and proposals
+- [Zed-SC Supply Chain](https://zedops.com/products/supply-chain/): material, transfer, purchase and reserve requests, procurement (RFQs, quotations), purchase orders and rate contracts, material management and inventory
+- [Zed-SE Site Execution](https://zedops.com/products/site-execution/): planning and scheduling, daily logs, workforce and time cards, inspections, incidents, snags and tasks
+- [Zed-FC Financial Control](https://zedops.com/products/financial-control/): budgets and revisions, committed cost from purchase orders, payment requests, client and vendor invoices, contract obligations
+- [ZedOps Enterprise](https://zedops.com/products/enterprise/): all four suites on one project record
+- [Book a demo](https://zedops.com/demo/)
+
 ## Platform
 
-- [Platform overview](https://zedops.com/solutions/): scheduling, site execution, materials, quality and closeout in one place
+- [Platform overview](https://zedops.com/solutions/): every module in detail
 - [Zed AI](https://zedops.com/zed-ai/): AI over the same project record your crews use, with Zed and six specialists (Foreman, Ledger, Hauler, Crew, Gauge, Warden)
 - Mobile app (iOS and Android): daily logs, time cards with GPS check-in, incidents, inspections, punch walkthroughs, material requests, approvals and push notifications
 
@@ -34,6 +48,8 @@ example https://zedops.com/ar/platform/module/finance/. Blog posts are English o
 - [Material management](https://zedops.com/platform/module/supply-chain/)
 - [Reporting and exports](https://zedops.com/platform/module/reporting-exports/)
 - [Settings and configuration](https://zedops.com/platform/module/settings/)
+- [Workforce intelligence](https://zedops.com/platform/module/workforce-intelligence/)
+- [Punch list management](https://zedops.com/platform/module/punch-list/)
 
 ## Who we serve
 
@@ -53,7 +69,8 @@ example https://zedops.com/ar/platform/module/finance/. Blog posts are English o
 
 ## Contact
 
-- [Request early access](https://zedops.com/early-access/)
+- [Book a demo](https://zedops.com/demo/)
+- [Early access programme](https://zedops.com/early-access/)
 - [Contact](https://zedops.com/contact/)
 - [Privacy policy](https://zedops.com/privacy/)
 - [Terms of use](https://zedops.com/terms/)

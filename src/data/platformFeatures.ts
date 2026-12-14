@@ -327,12 +327,6 @@ export const platformFeatureSections: PlatformFeatureSection[] = [
           "Route budget updates through the approvals your process requires and retain a history of what changed and why. That supports owner change discussions and internal governance without losing the original baseline.",
       },
       {
-        name: "Change orders",
-        summary: "Financial change orders from scope shifts through approval.",
-        detail:
-          "Track additions, deductions, and status so contract value stays aligned with what was agreed in writing. Linking change orders to budget and schedule context helps everyone see knock-on effects before signing.",
-      },
-      {
         name: "Direct cost / indirect cost",
         summary: "Classify and monitor cost types consistently.",
         detail:
@@ -348,7 +342,7 @@ export const platformFeatureSections: PlatformFeatureSection[] = [
         name: "Advance payments & client invoices",
         summary: "Track money paid out in advance and invoices raised to the client.",
         detail:
-          "Advance payments and client invoices sit beside payment requests and change orders, so commitments, billing and cash position come from the same project record.",
+          "Advance payments and client invoices sit beside payment requests, so commitments, billing and cash position come from the same project record.",
       },
       {
         name: "Multi-currency & exchange rates",
@@ -520,7 +514,7 @@ export const platformFeatureSections: PlatformFeatureSection[] = [
       },
       {
         name: "Templates",
-        summary: "Document layouts for bills, change orders, logs, estimates, invoices, and more.",
+        summary: "Document layouts for bills, logs, estimates, invoices, and more.",
         detail:
           "Per product configuration, templates standardise what customers and regulators see on paper. Updating a template refreshes future documents while leaving signed historical PDFs untouched.",
       },
@@ -536,6 +530,30 @@ export const platformFeatureSections: PlatformFeatureSection[] = [
         detail:
           "Match the navigation to what your contract and rollout include so users are not clicking into empty modules. Toggles support phased deployments and simpler training for smaller teams.",
       },
+    ],
+  },
+  {
+    id: "workforce-intelligence",
+    title: "Workforce Intelligence",
+    items: [
+      { name: "People directory", summary: "Keep employee, role, and team details together.", detail: "Use one people record for team details, roles, skills, and the project work they support." },
+      { name: "Attendance & leave", summary: "Record who is available and where they are working.", detail: "Review attendance and leave in the context of the people and projects they affect." },
+      { name: "Requests & approvals", summary: "Give people a clear path for routine requests.", detail: "Keep leave, equipment, and other requests visible from submission to decision." },
+      { name: "Task ownership", summary: "Connect assignments to the people doing the work.", detail: "See responsibility, due dates, and progress alongside the project task." },
+      { name: "Field visibility", summary: "Help site and office work from the same people context.", detail: "Keep team information and daily activity available where work is coordinated." },
+      { name: "Workforce reporting", summary: "Understand attendance and assignments over time.", detail: "Bring people records and work activity together for clearer review." },
+    ],
+  },
+  {
+    id: "punch-list",
+    title: "Punch List Management",
+    items: [
+      { name: "Capture punch items", summary: "Record the location, detail, and evidence for each issue.", detail: "Give every item a clear description and photos so the next person knows what needs to change." },
+      { name: "Assign responsibility", summary: "Put each item with the right team or contractor.", detail: "Keep ownership and due dates visible as closeout work moves forward." },
+      { name: "Track resolution", summary: "Follow status and discussion in one place.", detail: "Keep updates with the issue instead of spreading them across calls and messages." },
+      { name: "Verify completion", summary: "Review the fix before an item is closed.", detail: "Attach completion evidence and confirm the work meets the expected standard." },
+      { name: "Closeout record", summary: "Carry a reliable issue history into handover.", detail: "See what was raised, who resolved it, and when it was accepted." },
+      { name: "Punch reporting", summary: "Review open and closed work by area or owner.", detail: "Use the punch record to focus the next walk-through and closeout meeting." },
     ],
   },
 ];

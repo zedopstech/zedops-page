@@ -219,7 +219,7 @@ export default function IndustriesPreview() {
               id="dp-contractors"
               title={<>{t("For every ")}<Highlight>{t("contractor.")}</Highlight></>}
               body={t("Whether you build, manage, install or maintain, ZedOps connects your people, processes and projects in one platform.")}
-              cta={<TicketButton href="/contact">{t("Request a demo")}</TicketButton>}
+              cta={<TicketButton href="/demo" track="home_industries">{t("Book a demo")}</TicketButton>}
             />
           </motion.div>
         </div>

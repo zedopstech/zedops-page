@@ -11,7 +11,7 @@ import { ZED_SPECIALISTS, type ZedSpecialistKey } from "./zedSpecialists";
 const specialists: { key: ZedSpecialistKey; covers: string }[] = [
   { key: "zed", covers: "Ask anything across your projects: status, risk and next steps." },
   { key: "foreman", covers: "Projects, schedule, Gantt and tasks: what slipped and who owns it." },
-  { key: "ledger", covers: "Budgets, costs, payments and change orders, with variances explained." },
+  { key: "ledger", covers: "Budgets, costs and payments, with variances explained." },
   { key: "hauler", covers: "Requests, RFQs, purchase orders, inventory and the vendor portal." },
   { key: "crew", covers: "People, attendance, time cards and leave across your workforce." },
   { key: "gauge", covers: "Estimation and drawing takeoff, from quantities to a priced BOQ." },

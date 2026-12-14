@@ -40,6 +40,14 @@ const PERSONA = /^\/who-we-serve\/./;
 const SECTIONS = [
   [/^\/$/, "Construction operations"],
   [/^\/blog/, "Blog"],
+  [/^\/products\/pre-construction/, "Zed-PC · Pre-Construction"],
+  [/^\/products\/supply-chain/, "Zed-SC · Supply Chain"],
+  [/^\/products\/site-execution/, "Zed-SE · Site Execution"],
+  [/^\/products\/financial-control/, "Zed-FC · Financial Control"],
+  [/^\/products\/enterprise/, "ZedOps Enterprise"],
+  [/^\/products/, "Products"],
+  [/^\/demo/, "Book a demo"],
+  [/^\/lp\//, "ZedOps"],
   [/^\/(solutions|platform)/, "Platform"],
   [/^\/zed-ai/, "Zed AI"],
   [/^\/how-we-help/, "How we help"],
@@ -111,7 +119,7 @@ const started = Date.now();
 mkdirSync(OUT, { recursive: true });
 let count = 0;
 for (const route of routes()) {
-  if (route.image || route.noindex) continue;
+  if (route.image || (route.noindex && !route.robots)) continue;
   const svg = await satori(card(route), { width: W, height: H, fonts });
   const png = new Resvg(svg, { fitTo: { mode: "width", value: W }, font: { loadSystemFonts: false } }).render().asPng();
   writeFileSync(path.join(OUT, `${ogSlug(route.path)}.png`), png);

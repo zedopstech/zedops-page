@@ -14,6 +14,8 @@ import {
   estimationWorkflow,
 } from "@/data/estimationPage";
 import { ModuleCapabilities, ModuleClosingCta, ModuleComparison, ModuleConnected, ModuleHero } from "@/components/module/ModuleSections";
+import { moduleTrail } from "@/components/module/ModuleLandingTemplate";
+import ProductBreadcrumb from "@/components/product/ProductBreadcrumb";
 import {
   Container,
   CornerTicks,
@@ -554,6 +556,8 @@ export default function EstimationLanding(_props: { prev: NavModule | null; next
   return <>
     <ModuleHero
       isMobile={isMobile}
+      breadcrumb={<ProductBreadcrumb trail={moduleTrail("estimation", "Estimation & Proposals")} />}
+      suite="pre-construction"
       eyebrow="Estimation & proposals"
       title={<>{t("Build estimates with ")}<Highlight>{t("clarity.")}</Highlight><span className="block text-brand-navy/65">{t("Carry them into delivery.")}</span></>}
       body="Bring scope, quantities, rates, review, and proposals into one estimating workflow. Keep the approved cost plan connected to the project that follows."

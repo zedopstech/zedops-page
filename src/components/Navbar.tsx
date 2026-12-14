@@ -1,7 +1,7 @@
 import { LocalA } from "@/components/LocalLink";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, ChevronDown, Menu, X } from "lucide-react";
-import { dropdownMenus, type DropdownKey } from "@/data/navDropdownMenus";
+import { dropdownMenus, visibleItems, type DropdownKey } from "@/data/navDropdownMenus";
 import { TicketButton } from "./design-system/primitives";
 import MegaMenu from "./MegaMenu";
 import ZedOpsMark from "./ZedOpsMark";
@@ -79,10 +79,10 @@ export default function Navbar() {
           <span className="font-semibold text-white">Zed AI</span>{t(" works on the same job data.")}
         </p>
         <LocalA
-          href="/early-access"
+          href="/products"
           className="ms-3 inline-flex shrink-0 items-center gap-1 font-semibold text-white hover:text-[#FFB37F]"
         >
-          {t("Get access")} <ArrowRight size={13} aria-hidden />
+          {t("Explore products")} <ArrowRight size={13} className="rtl:rotate-180" aria-hidden />
         </LocalA>
       </div>
 
@@ -146,8 +146,8 @@ export default function Navbar() {
                 {t("Log in")}
               </LocalA>
               <LanguageToggle dark={dark} compact />
-              <TicketButton href="/early-access" variant={dark ? "white" : "navy"} className="!text-[14px]">
-                {t("Request a demo")}
+              <TicketButton href="/demo" variant={dark ? "white" : "navy"} className="!text-[14px]" track="navbar">
+                {t("Book a demo")}
               </TicketButton>
             </div>
 
@@ -188,25 +188,35 @@ export default function Navbar() {
                       <p className="mb-1.5 text-[12px] font-semibold uppercase tracking-[0.08em] text-[#616D82]">
                         {t(section.heading)}
                       </p>
-                      {section.items.map((item) => (
+                      {visibleItems(section).map((item) => (
                         <LocalA
-                          key={item.label}
+                          key={item.href}
                           href={item.href}
-                          {...("external" in item && item.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                          className="block py-2 text-[15px] text-[#2B3A55] hover:text-brand-navy"
+                          {...(item.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                          className="flex items-baseline gap-2 py-2 text-[15px] text-[#2B3A55] hover:text-brand-navy"
                           onClick={() => setOpen(false)}
                         >
+                          {item.code ? <span className="text-[12px] font-semibold text-[#C2410C]">{item.code}</span> : null}
                           {t(item.label)}
                         </LocalA>
                       ))}
                     </div>
                   ))}
+                  {dropdownMenus[label].cta ? (
+                    <LocalA
+                      href={dropdownMenus[label].cta!.href}
+                      onClick={() => setOpen(false)}
+                      className="inline-flex items-center gap-1.5 py-1 text-[14px] font-semibold text-brand-navy"
+                    >
+                      {t(dropdownMenus[label].cta!.label)} <ArrowRight size={14} className="rtl:rotate-180" aria-hidden />
+                    </LocalA>
+                  ) : null}
                 </div>
               </details>
             ))}
             <div className="mt-5 grid gap-3">
-              <TicketButton href="/early-access" full>
-                {t("Request a demo")}
+              <TicketButton href="/demo" full track="mobile_nav">
+                {t("Book a demo")}
               </TicketButton>
               <LocalA
                 href="https://app.zedops.com/login"

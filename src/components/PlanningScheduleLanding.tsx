@@ -4,6 +4,8 @@ import { t } from "@/i18n";
 import type { PlatformFeatureSection } from "@/data/platformFeatures";
 import { planningAiRoadmap, planningFeatures, planningSources } from "@/data/planningScheduleData";
 import { ModuleCapabilities, ModuleClosingCta, ModuleComparison, ModuleConnected, ModuleHero, ModuleWorkflowTabs } from "@/components/module/ModuleSections";
+import { moduleTrail } from "@/components/module/ModuleLandingTemplate";
+import ProductBreadcrumb from "@/components/product/ProductBreadcrumb";
 import {
   CornerTicks,
   Highlight,
@@ -144,7 +146,7 @@ function PlanningProductView() {
 export default function PlanningScheduleLanding(_props: { prev: NavModule | null; next: NavModule | null }) {
   const isMobile = useIsMobile();
   return <>
-    <ModuleHero isMobile={isMobile} eyebrow="Planning & scheduling" title={<>{t("Make the plan clear.")}<span className="block text-brand-navy/65">{t("Keep the work moving.")}</span></>} body="Build the programme, assign activities, and compare field progress with the baseline in one connected scheduling workflow." product={<PlanningProductView />} capabilitiesId="planning-capabilities" />
+    <ModuleHero isMobile={isMobile} breadcrumb={<ProductBreadcrumb trail={moduleTrail("planning-execution", "Planning & Scheduling")} />} suite="site-execution" eyebrow="Planning & scheduling" title={<>{t("Make the plan clear.")}<span className="block text-brand-navy/65">{t("Keep the work moving.")}</span></>} body="Build the programme, assign activities, and compare field progress with the baseline in one connected scheduling workflow." product={<PlanningProductView />} capabilitiesId="planning-capabilities" />
     <Capabilities isMobile={isMobile} />
     <Workflow isMobile={isMobile} />
     <Comparison isMobile={isMobile} />

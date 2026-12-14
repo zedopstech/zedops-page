@@ -47,6 +47,10 @@ const OwnersPage = lazy(() => import("@/pages/personas/OwnersPage"));
 const PMPage = lazy(() => import("@/pages/personas/PMPage"));
 const ConsultantsPage = lazy(() => import("@/pages/personas/ConsultantsPage"));
 const ModuleSandbox = lazy(() => import("@/pages/sandbox/ModuleSandbox"));
+const ProductsHubPage = lazy(() => import("@/pages/ProductsHubPage"));
+const ProductSuitePage = lazy(() => import("@/pages/ProductSuitePage"));
+const DemoPage = lazy(() => import("@/pages/DemoPage"));
+const CampaignPage = lazy(() => import("@/pages/CampaignPage"));
 
 const queryClient = new QueryClient();
 
@@ -105,6 +109,14 @@ function Router() {
         <Switch>
           <Route path="/" component={Home} />
           {/* {!HIDE_PRICING ? <Route path="/pricing" component={PricingPage} /> : null} */}
+          <Route path="/products" component={ProductsHubPage} />
+          <Route path="/products/:suiteId">
+            {(params) => <ProductSuitePage key={params.suiteId} params={params} />}
+          </Route>
+          <Route path="/demo" component={DemoPage} />
+          <Route path="/lp/:slug">
+            {(params) => <CampaignPage key={params.slug} params={params} />}
+          </Route>
           <Route path="/solutions" component={SolutionsPage} />
           <Route path="/platform/module/:moduleId">
             {(params) => <PlatformModulePage key={params.moduleId} params={params} />}

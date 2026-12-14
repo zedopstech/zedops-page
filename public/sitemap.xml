@@ -3,7 +3,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://zedops.com/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/" />
@@ -15,7 +15,7 @@
   </url>
   <url>
     <loc>https://zedops.com/ar/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/" />
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://zedops.com/fr/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/" />
@@ -39,7 +39,7 @@
   </url>
   <url>
     <loc>https://zedops.com/es/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/" />
@@ -51,7 +51,7 @@
   </url>
   <url>
     <loc>https://zedops.com/tr/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/" />
@@ -1083,7 +1083,7 @@
   </url>
   <url>
     <loc>https://zedops.com/contact/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/contact/" />
@@ -1095,7 +1095,7 @@
   </url>
   <url>
     <loc>https://zedops.com/ar/contact/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/contact/" />
@@ -1107,7 +1107,7 @@
   </url>
   <url>
     <loc>https://zedops.com/fr/contact/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/contact/" />
@@ -1119,7 +1119,7 @@
   </url>
   <url>
     <loc>https://zedops.com/es/contact/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/contact/" />
@@ -1131,7 +1131,7 @@
   </url>
   <url>
     <loc>https://zedops.com/tr/contact/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/contact/" />
@@ -1143,7 +1143,7 @@
   </url>
   <url>
     <loc>https://zedops.com/privacy/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.20</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/privacy/" />
@@ -1155,7 +1155,7 @@
   </url>
   <url>
     <loc>https://zedops.com/ar/privacy/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.20</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/privacy/" />
@@ -1167,7 +1167,7 @@
   </url>
   <url>
     <loc>https://zedops.com/fr/privacy/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.20</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/privacy/" />
@@ -1179,7 +1179,7 @@
   </url>
   <url>
     <loc>https://zedops.com/es/privacy/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.20</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/privacy/" />
@@ -1191,7 +1191,7 @@
   </url>
   <url>
     <loc>https://zedops.com/tr/privacy/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.20</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/privacy/" />
@@ -1980,6 +1980,546 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/platform/module/settings/" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/platform/module/settings/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/platform/module/settings/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/platform/module/workforce-intelligence/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/platform/module/workforce-intelligence/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/ar/platform/module/workforce-intelligence/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/platform/module/workforce-intelligence/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/fr/platform/module/workforce-intelligence/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/platform/module/workforce-intelligence/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/es/platform/module/workforce-intelligence/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/platform/module/workforce-intelligence/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/tr/platform/module/workforce-intelligence/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/platform/module/workforce-intelligence/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/platform/module/workforce-intelligence/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/platform/module/punch-list/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/platform/module/punch-list/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/ar/platform/module/punch-list/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/platform/module/punch-list/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/fr/platform/module/punch-list/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/platform/module/punch-list/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/es/platform/module/punch-list/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/platform/module/punch-list/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/tr/platform/module/punch-list/</loc>
+    <lastmod>2026-10-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/platform/module/punch-list/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/platform/module/punch-list/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/products/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/ar/products/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/fr/products/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/es/products/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/tr/products/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/products/pre-construction/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/pre-construction/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/ar/products/pre-construction/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/pre-construction/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/fr/products/pre-construction/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/pre-construction/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/es/products/pre-construction/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/pre-construction/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/tr/products/pre-construction/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/pre-construction/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/pre-construction/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/products/supply-chain/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/supply-chain/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/ar/products/supply-chain/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/supply-chain/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/fr/products/supply-chain/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/supply-chain/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/es/products/supply-chain/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/supply-chain/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/tr/products/supply-chain/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/supply-chain/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/products/site-execution/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/site-execution/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/ar/products/site-execution/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/site-execution/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/fr/products/site-execution/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/site-execution/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/es/products/site-execution/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/site-execution/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/tr/products/site-execution/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/site-execution/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/site-execution/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/products/financial-control/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/financial-control/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/ar/products/financial-control/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/financial-control/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/fr/products/financial-control/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/financial-control/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/es/products/financial-control/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/financial-control/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/tr/products/financial-control/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/financial-control/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/financial-control/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/products/enterprise/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/enterprise/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/ar/products/enterprise/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/enterprise/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/fr/products/enterprise/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/enterprise/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/es/products/enterprise/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/enterprise/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/tr/products/enterprise/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/products/enterprise/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/products/enterprise/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/demo/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/demo/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/demo/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/demo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/demo/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/demo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/demo/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/ar/demo/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/demo/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/demo/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/demo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/demo/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/demo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/demo/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/fr/demo/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/demo/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/demo/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/demo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/demo/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/demo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/demo/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/es/demo/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/demo/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/demo/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/demo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/demo/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/demo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/demo/" />
+  </url>
+  <url>
+    <loc>https://zedops.com/tr/demo/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zedops.com/demo/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zedops.com/ar/demo/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zedops.com/fr/demo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zedops.com/es/demo/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zedops.com/tr/demo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zedops.com/demo/" />
   </url>
   <url>
     <loc>https://zedops.com/blog/snagging-to-handover/</loc>

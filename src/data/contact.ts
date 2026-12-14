@@ -28,4 +28,6 @@ export const contact = {
   salesEmail: "sales@zedops.com",
   securityEmail: "security@zedops.com",
   hours: "Monday to Friday, 9:00 to 18:00 GST",
+  /** Cal.com event used for demo bookings (cal.com/<demoCalLink>). */
+  demoCalLink: "hello-zedops/demo",
 };

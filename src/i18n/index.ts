@@ -132,7 +132,31 @@ export function redirectLegacyLangParam(): boolean {
  * simply renders in English instead of breaking.
  */
 export function translateTo(lang: Lang, text: string): string {
-  return lang === "en" ? text : (dictionaries[lang][text] ?? text);
+  if (lang === "en") return text;
+  const hit = dictionaries[lang][text];
+  if (hit === undefined) recordMiss(lang, text);
+  return hit ?? text;
+}
+
+/**
+ * Build-time translation report. scripts/prerender.mjs sets `globalThis.__zedopsI18nMisses` to a
+ * Map before rendering; every English string rendered without a dictionary entry is recorded so
+ * the build can list what still needs translating. In the browser the global is never set, so
+ * this costs one property read.
+ */
+const valueSets: Partial<Record<Lang, Set<string>>> = {};
+function translatedValues(lang: Exclude<Lang, "en">): Set<string> {
+  return (valueSets[lang] ??= new Set(Object.values(dictionaries[lang])));
+}
+
+function recordMiss(lang: Exclude<Lang, "en">, text: string) {
+  const sink = (globalThis as { __zedopsI18nMisses?: Map<string, Set<string>> }).__zedopsI18nMisses;
+  if (!sink || !text.trim() || !/[A-Za-z]/.test(text)) return;
+  // Some components translate a string their parent already translated; that is not a gap.
+  if (translatedValues(lang).has(text)) return;
+  let set = sink.get(lang);
+  if (!set) sink.set(lang, (set = new Set()));
+  set.add(text);
 }
 
 export function t(text: string): string {
@@ -160,6 +184,7 @@ export function seoText(lang: Lang, text: string): string {
     const tpl = dictionaries[lang][key];
     if (tpl) return tpl.replace("{title}", dictionaries[lang][m[1]] ?? m[1]);
   }
+  recordMiss(lang, text);
   return text;
 }
 

@@ -12,7 +12,7 @@ const challenges = [
   {
     icon: AlertOctagon,
     title: "Budget and change-order drift is hard to see early",
-    desc: "Budget revisions, change orders, direct and indirect costs, and payment requests are critical  -  but they are painful to consolidate across GCs and internal finance.",
+    desc: "Budget revisions, direct and indirect costs, and payment requests are critical  -  but they are painful to consolidate across GCs and internal finance.",
   },
   {
     icon: Users2,
@@ -33,7 +33,7 @@ const features: Feature[] = [
   {
     icon: Receipt,
     title: "Finance on the same project record",
-    desc: "Budgets and cost structures, routed budget revisions, change orders, direct and indirect cost tracking, and payment requests  -  aligned to the same project your teams execute in.",
+    desc: "Budgets and cost structures, routed budget revisions, direct and indirect cost tracking, and payment requests  -  aligned to the same project your teams execute in.",
     badge: "Finance",
     mockType: "dashboard",
     mockScenario: "owners-finance",

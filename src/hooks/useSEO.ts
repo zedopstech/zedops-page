@@ -17,6 +17,11 @@ interface SEOProps {
   type?: "website" | "article";
   /** Keeps the page out of the index. Use for sandboxes, thin or duplicate pages. */
   noindex?: boolean;
+  /**
+   * Explicit robots content, overriding the noindex/language default. Campaign pages use
+   * "noindex, follow": out of the index but still passing link equity, and still given an OG card.
+   */
+  robots?: string;
   /** ISO date, for article:published_time / article:modified_time. */
   publishedTime?: string;
   modifiedTime?: string;
@@ -92,6 +97,7 @@ export function useSEO({
   imageAlt,
   type = "website",
   noindex = false,
+  robots,
   publishedTime,
   modifiedTime,
   author,
@@ -112,8 +118,9 @@ export function useSEO({
     const neutralPath = langFromPath(path ?? location).path;
     const url = pageUrl(localize(neutralPath, lang));
     // Explicit image wins; otherwise the generated English card for this path (all languages share it).
-    const imageUrl = absoluteUrl(image ?? (noindex ? SITE.ogImage : ogImagePath(neutralPath)));
-    const imageDescription = imageAlt ?? (noindex ? `${SITE.name} – ${SITE.tagline}` : title);
+    const plainNoindex = noindex && !robots;
+    const imageUrl = absoluteUrl(image ?? (plainNoindex ? SITE.ogImage : ogImagePath(neutralPath)));
+    const imageDescription = imageAlt ?? (plainNoindex ? `${SITE.name} – ${SITE.tagline}` : title);
 
     document.title = title;
     setMeta("name", "description", description);
@@ -124,7 +131,9 @@ export function useSEO({
       "meta[name='robots']",
       { tag: "meta", attrs: { name: "robots" } },
       {
-        content: noindex
+        content: robots
+          ? robots
+          : noindex
           ? "noindex, nofollow"
           : isIndexedLang(lang)
             ? "index, follow, max-image-preview:large"
@@ -225,6 +234,7 @@ export function useSEO({
     imageAlt,
     type,
     noindex,
+    robots,
     publishedTime,
     modifiedTime,
     author,

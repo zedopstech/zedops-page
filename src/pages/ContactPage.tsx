@@ -12,10 +12,10 @@ import Footer from "@/components/Footer";
 import { framePad, Muted, Section } from "@/components/design-system/primitives";
 import { contact, offices } from "@/data/contact";
 
-const topics = ["Book a demo", "Pricing", "Security & IT", "Partnership", "Support", "Something else"];
-const topicFromQuery: Record<string, string> = { demo: "Book a demo", security: "Security & IT", pricing: "Pricing" };
+const topics = ["Book a demo", "Talk to sales", "Pricing", "Security & IT", "Partnership", "Support", "Something else"];
+const topicFromQuery: Record<string, string> = { demo: "Book a demo", sales: "Talk to sales", security: "Security & IT", pricing: "Pricing" };
 
-const demoCalLink = "hello-zedops/demo";
+const demoCalLink = contact.demoCalLink;
 
 const field =
   "mt-1.5 h-11 w-full rounded-md border border-[#DCE3ED] bg-white px-3.5 text-[15px] text-brand-navy placeholder:text-[#677388] outline-none transition-colors focus:border-brand-navy";
@@ -130,7 +130,7 @@ export default function ContactPage() {
                   </LocalA>
                 </motion.div>
               ) : (
-                <form onSubmit={onSubmit} aria-labelledby="contact-form-title" className="relative">
+                <form onSubmit={onSubmit} onFocus={lead.markStarted} aria-labelledby="contact-form-title" className="relative">
                   <Honeypot inputRef={lead.honeypot} />
                   <h2 id="contact-form-title" className="text-[22px] font-medium tracking-[-0.025em] text-brand-navy">{t("Send us a message")}</h2>
                   <div className="mt-6 grid gap-5 sm:grid-cols-2">

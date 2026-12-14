@@ -143,7 +143,7 @@ export default function RoadmapPage() {
                 <p className="mt-2 text-[15px] leading-[1.6] text-[#5E6C84]">{t("We read every one, and we will reply if we have questions.")}</p>
               </div>
             ) : (
-            <form onSubmit={onSubmit} className="relative rounded-xl border border-[#E3E8F0] bg-white p-6 sm:p-8">
+            <form onSubmit={onSubmit} onFocus={lead.markStarted} className="relative rounded-xl border border-[#E3E8F0] bg-white p-6 sm:p-8">
               <Honeypot inputRef={lead.honeypot} />
               <label className="block text-[13px] text-[#5E6C84]">{t("Work email")}
                 <input name="email" type="email" required autoComplete="email" placeholder={t("you@company.com")} className={`${field} h-11`} />

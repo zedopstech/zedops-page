@@ -62,6 +62,9 @@ function addJsonLd(html, blocks) {
   return html.replace("</head>", `${tags}\n</head>`);
 }
 
+// Strings rendered without a translation, per language (filled by translateTo in src/i18n).
+globalThis.__zedopsI18nMisses = new Map();
+
 // Build-time render of the real React tree (see src/entry-server.tsx, built to dist/server).
 const { render: renderApp, seoText } = await import(pathToFileURL(path.join(ROOT, "dist/server/entry-server.js")).href);
 
@@ -90,11 +93,14 @@ function render(shell, route, lang) {
   const neutral = route.path;
   const url = pageUrl(localePath(neutral, lang));
   // Explicit image (blog frontmatter) wins; otherwise the generated English card for the path.
-  const image = absolute(route.image || (route.noindex ? OG_DEFAULT : ogImagePath(neutral)));
+  // Campaign pages (noindex but with their own `robots`) still get a card: they are made to be shared.
+  const plainNoindex = route.noindex && !route.robots;
+  const image = absolute(route.image || (plainNoindex ? OG_DEFAULT : ogImagePath(neutral)));
   const title = seoText(lang, route.title);
   const description = seoText(lang, route.description);
-  const imageAlt = route.imageAlt || (route.noindex ? "ZedOps – AI MEP & Construction Execution Platform" : title);
-  const translated = hasAlternates(route);
+  const imageAlt = route.imageAlt || (plainNoindex ? "ZedOps – AI MEP & Construction Execution Platform" : title);
+  // Pages kept out of the index (campaigns) advertise no alternates.
+  const translated = hasAlternates(route) && !route.noindex;
 
   let html = setHtmlLang(shell, lang);
   html = setTitle(html, title);
@@ -131,7 +137,9 @@ function render(shell, route, lang) {
   if (route.type === "article") {
     html = setMeta(html, "property", "article:author", route.author || "ZedOps");
   }
-  if (route.noindex) {
+  if (route.robots) {
+    html = setMeta(html, "name", "robots", route.robots);
+  } else if (route.noindex) {
     html = setMeta(html, "name", "robots", "noindex, nofollow");
   } else if (!isIndexedLang(lang)) {
     // Live but not indexed until the language is translated (src/config/seoLangs.json).
@@ -187,5 +195,13 @@ notFound = setMeta(notFound, "name", "description", "That page does not exist. H
 notFound = setCanonical(notFound, pageUrl("/"));
 notFound = setMeta(notFound, "name", "robots", "noindex, nofollow");
 writeFileSync(path.join(DIST, "404.html"), inject(notFound, await renderApp("/__not-found__"), "en"));
+
+// Translation report: dist/i18n-missing.json lists every rendered English string that has no
+// entry in a language's dictionary. Not a failure (English is the fallback), but a release with
+// new copy should drive this to zero for the indexed languages before it ships.
+const misses = Object.fromEntries([...globalThis.__zedopsI18nMisses].map(([lang, set]) => [lang, [...set].sort()]));
+writeFileSync(path.join(ROOT, "dist/i18n-missing.json"), JSON.stringify(misses, null, 2));
+const missSummary = Object.entries(misses).map(([lang, list]) => `${lang} ${list.length}`).join(", ");
+console.log(`prerender: untranslated strings: ${missSummary || "none"} (dist/i18n-missing.json)`);
 
 console.log(`prerender: ${written} route files (${all.length} routes, ${LANGS.length} languages) + 404.html`);

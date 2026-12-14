@@ -1,0 +1,40 @@
+{
+  "$comment": "Single source of truth for the product pages' head copy. Read by src/data/productSuites.ts (useSEO) and scripts/lib/routes.mjs (prerender, sitemap), so the two cannot drift.",
+  "hub": {
+    "path": "/products",
+    "title": "Products – ZedOps",
+    "description": "Four connected product suites for MEP and EPC contractors: Pre-Construction, Supply Chain, Site Execution and Financial Control, on one project record with Zed Core and Zed AI."
+  },
+  "pages": [
+    {
+      "id": "pre-construction",
+      "code": "Zed-PC",
+      "title": "Zed-PC Pre-Construction: Takeoff, Estimation & Proposals – ZedOps",
+      "description": "Measure drawings, build the BOQ on your own rates and send the proposal from the same estimate. Zed-PC takes MEP and EPC contractors from drawing to tender."
+    },
+    {
+      "id": "supply-chain",
+      "code": "Zed-SC",
+      "title": "Zed-SC Supply Chain: Requests, Procurement & Inventory – ZedOps",
+      "description": "Material, transfer, purchase and reserve requests, RFQs, purchase orders, goods receipt and stock across sites, with approvals and vendor responses on one record."
+    },
+    {
+      "id": "site-execution",
+      "code": "Zed-SE",
+      "title": "Zed-SE Site Execution: Scheduling, Daily Logs, Workforce & Quality – ZedOps",
+      "description": "Plan the work, log each site day, track attendance and close inspections, incidents and snags against the same project record, from the office or the mobile app."
+    },
+    {
+      "id": "financial-control",
+      "code": "Zed-FC",
+      "title": "Zed-FC Financial Control: Budget, Commitments & Invoicing – ZedOps",
+      "description": "Budgets from the estimate, committed cost from purchase orders, payment requests, invoices and revisions by cost code: financial control for the whole project lifecycle."
+    },
+    {
+      "id": "enterprise",
+      "code": "Enterprise",
+      "title": "ZedOps Enterprise: The Connected Construction Platform – ZedOps",
+      "description": "All four ZedOps suites on one project record: estimation, procurement, site execution and financial control, with shared roles, approvals and Zed AI."
+    }
+  ]
+}

@@ -1,518 +1,159 @@
 /**
- * Mega-menu definitions for the main nav.
+ * Mega-menu definitions for the main nav: Products, Solutions, Resources, Company.
  *
- * `dropdownMenusGeneral` is the full marketing site (GCs, owners, broad construction).
- * `dropdownMenusMep` keeps the same structure and routes but MEP + execution + AI copy.
+ * Rendering is data-driven (src/components/MegaMenu.tsx): each section declares its layout, so
+ * adding an item or a section is a data change, not a component change.
  *
- * Toggle which one is active via `SITE_FOCUS_MEP_EXECUTION` in `@/config/siteFocus`.
- * To go back to general marketing: set `SITE_FOCUS_MEP_EXECUTION` to `false`; no need to
- * uncomment anything; both datasets stay in this file.
+ * Rules
+ * - No dead links. A resource with no content yet (walkthroughs, videos, case studies) is
+ *   declared with `hidden: true` and is not rendered until the content exists.
+ * - No pricing links (HIDE_PRICING in src/config/siteFocus.ts stays the switch for those).
+ * - Product entries come from src/data/productSuites.ts so names and focus lines match the pages.
  */
-import {
-  Cpu,
-  Building2,
-  HardHat,
-  ClipboardList,
-  Briefcase,
-  BookOpen,
-  Map,
-  ScrollText,
-  CalendarClock,
-  FolderOpen,
-  ShieldCheck,
-  FolderKanban,
-  Layers,
-  Landmark,
-  Package,
-  Info,
-  Shield,
-  Mail,
-  Sparkles,
-  Users,
-  Compass,
-  ListChecks,
-} from "lucide-react";
+import { BookOpen, Briefcase, Building2, CalendarClock, Clapperboard, Compass, FileText, GraduationCap, HardHat, Info, LifeBuoy, Mail, Map, PlayCircle, Rocket, Shield, Users } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import { SITE_FOCUS_MEP_EXECUTION, HIDE_PRICING } from "@/config/siteFocus";
+import { platformFoundation, productHref, productSuites, SUITE_ORDER } from "@/data/productSuites";
 
-/** Shared Platform mega-menu (lifecycle groups → module pages). No hub `/platform` page. */
-const platformMenu = {
+export interface NavItem {
+  icon: LucideIcon;
+  label: string;
+  desc: string;
+  href: string;
+  /** Suite code shown before the label ("Zed-SC"). */
+  code?: string;
+  external?: boolean;
+  /** Persona photo, for `cards` sections. */
+  image?: string;
+  /** Declared but not shown until the content exists. */
+  hidden?: boolean;
+}
+
+export interface NavSection {
+  heading: string;
+  /** list: icon rows · cards: image cards. `cols` applies to lists. */
+  layout?: "list" | "cards";
+  cols?: 1 | 2;
+  items: readonly NavItem[];
+}
+
+export interface NavMenu {
+  intro: { title: string; body: string };
+  sections: readonly NavSection[];
+  cta?: { label: string; href: string };
+  /** Grid template for the sections on desktop (Tailwind classes). */
+  grid: string;
+  /** Optional dark band under the sections. */
+  band?: { icon: LucideIcon; label: string; desc: string; href: string; action: string };
+}
+
+const suiteItems: NavItem[] = SUITE_ORDER.map((id) => ({
+  icon: productSuites[id].icon,
+  code: productSuites[id].code,
+  label: productSuites[id].name,
+  desc: productSuites[id].focus,
+  href: productHref(id),
+}));
+
+const ai = platformFoundation.find((f) => f.id === "ai")!;
+const core = platformFoundation.find((f) => f.id === "core")!;
+
+const products: NavMenu = {
+  intro: { title: "Products", body: "Four connected suites for the construction lifecycle: estimate, procure, execute, control." },
+  grid: "grid-cols-[2fr_1fr]",
   sections: [
+    { heading: "Product suites", cols: 2, items: suiteItems },
     {
-      heading: "Pre-construction",
+      heading: "Platform",
       items: [
-        {
-          icon: ClipboardList,
-          label: "Estimation & proposals",
-          desc: "Takeoffs, BOQs and bids",
-          href: "/platform/module/estimation",
-        },
-        {
-          icon: CalendarClock,
-          label: "Planning & scheduling",
-          desc: "Programmes and progress",
-          href: "/platform/module/planning-execution",
-        },
-      ],
-    },
-    {
-      heading: "Construction execution",
-      items: [
-        {
-          icon: Package,
-          label: "Materials Management",
-          desc: "Requests to deliveries",
-          href: "/platform/module/supply-chain",
-        },
-        {
-          icon: FolderOpen,
-          label: "Daily execution intelligence",
-          desc: "Daily logs and site reports",
-          href: "/platform/module/daily-intelligence",
-        },
-        {
-          icon: Users,
-          label: "Workforce intelligence",
-          desc: "Attendance and crews",
-          href: "/platform/module/workforce-intelligence",
-        },
-        {
-          icon: ShieldCheck,
-          label: "Quality & safety",
-          desc: "Inspections and incidents",
-          href: "/platform/module/quality-safety-closeout",
-        },
-        {
-          icon: FolderKanban,
-          label: "Tasks resolution",
-          desc: "Assign and close tasks",
-          href: "/platform/module/projects",
-        },
-        {
-          icon: Landmark,
-          label: "Budget & cost control",
-          desc: "Budgets, costs, cash flow",
-          href: "/platform/module/finance",
-        },
-      ],
-    },
-    {
-      heading: "Project closeout",
-      items: [
-        {
-          icon: ListChecks,
-          label: "Punch list management",
-          desc: "Snags to sign-off",
-          href: "/platform/module/punch-list",
-        },
-      ],
-    },
-    {
-      heading: "Platform core",
-      items: [
-        {
-          icon: Layers,
-          label: "Core",
-          desc: "Directory, library, admin",
-          href: "/platform/module/core",
-        },
+        { icon: productSuites.enterprise.icon, label: "ZedOps Enterprise", desc: "All four suites, one record", href: productHref("enterprise") },
+        { icon: core.icon, label: "Zed Core", desc: "Directory, projects, settings", href: core.href },
+        { icon: Compass, label: "All modules", desc: "Every capability in detail", href: "/solutions" },
       ],
     },
   ],
-  cta: { label: "Explore modules", href: "/platform/module/core" },
-  footerCard: {
-    icon: Cpu,
-    label: "Zed AI",
-    desc: "Your copilot on live project data",
-    href: "/zed-ai",
-  },
-} as const;
+  cta: { label: "Explore products", href: "/products" },
+  band: { icon: ai.icon, label: "Zed AI", desc: "Intelligence on your own project data", href: ai.href, action: "Explore Zed AI" },
+};
 
-/** Shared Company mega-menu. */
-const companyMenu = {
+const solutions: NavMenu = {
+  intro: { title: "Solutions", body: "ZedOps by the way your organisation works." },
+  grid: "grid-cols-[1fr_2fr]",
+  sections: [
+    {
+      heading: "Find your fit",
+      items: [
+        { icon: HardHat, label: "By industry", desc: "MEP, EPC and specialist contractors", href: "/#industries" },
+        { icon: Building2, label: "By company", desc: "Contractors, owners, consultants", href: "/how-we-help/company" },
+        { icon: Briefcase, label: "By department", desc: "Field, office, commercial, quality", href: "/how-we-help/team" },
+        { icon: Users, label: "By role", desc: "What each role sees and does", href: "/how-we-help/role" },
+        { icon: CalendarClock, label: "By project stage", desc: "Preconstruction to closeout", href: "/how-we-help/project-stage" },
+      ],
+    },
+    {
+      heading: "Built for you",
+      layout: "cards",
+      items: [
+        { icon: HardHat, label: "General contractors", desc: "Trades, logs and closeout", href: "/who-we-serve/general-contractors", image: "/personas/site-supervisor.jpg" },
+        { icon: Users, label: "Project managers", desc: "Schedule to punch", href: "/who-we-serve/project-managers", image: "/personas/project-managers.jpg" },
+        { icon: Briefcase, label: "Consultants & CM firms", desc: "Many clients, one view", href: "/who-we-serve/consultants", image: "/contractors/subco.webp" },
+        { icon: Building2, label: "Owners & developers", desc: "Portfolio visibility", href: "/who-we-serve/owners", image: "/personas/company-owner.jpg" },
+      ],
+    },
+  ],
+  cta: { label: "How we help", href: "/how-we-help" },
+};
+
+const resources: NavMenu = {
+  intro: { title: "Resources", body: "Guides, product help and notes from the field." },
+  grid: "grid-cols-1",
+  sections: [
+    {
+      heading: "Learn",
+      cols: 2,
+      items: [
+        { icon: BookOpen, label: "Blog", desc: "Notes from the field", href: "/blog" },
+        { icon: LifeBuoy, label: "Knowledge base & help center", desc: "Guides and how-tos", href: "https://docs.zedops.com/", external: true },
+        { icon: Map, label: "Product roadmap", desc: "What's live and next", href: "/roadmap" },
+        { icon: PlayCircle, label: "Product walkthroughs", desc: "Guided tours by suite", href: "/resources/walkthroughs", hidden: true },
+        { icon: Clapperboard, label: "Product videos", desc: "See each suite in action", href: "/resources/videos", hidden: true },
+        { icon: FileText, label: "Case studies", desc: "Customer stories", href: "/resources/case-studies", hidden: true },
+        { icon: GraduationCap, label: "Early access programme", desc: "Pilot ZedOps with our team", href: "/early-access" },
+      ],
+    },
+  ],
+  cta: { label: "Browse the blog", href: "/blog" },
+};
+
+const company: NavMenu = {
+  intro: { title: "Company", body: "Who we are and how to reach us." },
+  grid: "max-w-[640px] grid-cols-2",
   sections: [
     {
       heading: "About ZedOps",
       items: [
-        {
-          icon: Info,
-          label: "About Us",
-          desc: "Our story and team",
-          href: "/about",
-        },
-        {
-          icon: Shield,
-          label: "Security",
-          desc: "How we protect your data",
-          href: "/security",
-        },
-        {
-          icon: Mail,
-          label: "Contact",
-          desc: "Talk to our team",
-          href: "/contact",
-        },
+        { icon: Info, label: "About us", desc: "Our story and team", href: "/about" },
+        { icon: Shield, label: "Security & compliance", desc: "How we protect your data", href: "/security" },
       ],
     },
     {
-      heading: "Connect",
+      heading: "Get in touch",
       items: [
-        {
-          icon: Users,
-          label: "Who we serve",
-          desc: "Find your role",
-          href: "/who-we-serve",
-        },
-        {
-          icon: Sparkles,
-          label: "Early access",
-          desc: "Get a guided walkthrough",
-          href: "/early-access",
-        },
+        { icon: Mail, label: "Contact us", desc: "Talk to our team", href: "/contact" },
+        { icon: Rocket, label: "Contact sales", desc: "Plan a roll-out", href: "/contact?topic=sales" },
       ],
     },
   ],
-  cta: { label: "Contact us", href: "/contact" },
-} as const;
+  cta: { label: "Book a demo", href: "/demo" },
+};
 
-export const dropdownMenusGeneral = {
-  Platform: platformMenu,
-  Solutions: {
-    sections: [
-      {
-        heading: "Highlights",
-        items: [
-          {
-            icon: Cpu,
-            label: "Zed AI",
-            desc: "Your project copilot",
-            subtitle: "Insights, report prep, writing assist, and actions  -  live project data and your permissions.",
-            href: "/zed-ai",
-            highlight: true,
-          },
-          {
-            icon: Compass,
-            label: "How we help",
-            desc: "By stage, team and role",
-            subtitle:
-              "See how ZedOps fits preconstruction through closeout — and which modules matter for each team.",
-            href: "/how-we-help",
-            highlight: true,
-          },
-        ],
-      },
-      {
-        heading: "By Project Stage",
-        items: [
-          {
-            icon: ClipboardList,
-            label: "Preconstruction",
-            desc: "Estimate and plan",
-            href: "/how-we-help/project-stage#preconstruction",
-          },
-          {
-            icon: HardHat,
-            label: "Construction",
-            desc: "Build and track",
-            href: "/how-we-help/project-stage#construction",
-          },
-          {
-            icon: Building2,
-            label: "Closeout",
-            desc: "Inspect and hand over",
-            href: "/how-we-help/project-stage#closeout",
-          },
-          {
-            icon: Layers,
-            label: "Platform Core",
-            desc: "Setup and admin",
-            href: "/how-we-help/project-stage#platform-core",
-          },
-        ],
-      },
-    ],
-    cta: { label: "Explore all capabilities", href: "/solutions" },
-    featured: {
-      tag: "Overview",
-      title: "One platform from preconstruction to closeout.",
-      readTime: "How we help",
-      href: "/how-we-help",
-      image: "",
-    },
-  },
-  "Built for you": {
-    sections: [
-      {
-        heading: "By Role",
-        items: [
-          {
-            icon: HardHat,
-            label: "General Contractors",
-            desc: "Bid to closeout",
-            href: "/who-we-serve/general-contractors",
-            image: "/personas/site-supervisor.jpg",
-          },
-          {
-            icon: Building2,
-            label: "Owners & Developers",
-            desc: "Portfolio visibility",
-            href: "/who-we-serve/owners",
-            image: "/personas/company-owner.jpg",
-          },
-          {
-            icon: ClipboardList,
-            label: "Project Managers",
-            desc: "One workspace for the job",
-            href: "/who-we-serve/project-managers",
-            image: "/personas/project-managers.jpg",
-          },
-          {
-            icon: Briefcase,
-            label: "Consultants & CM Firms",
-            desc: "Many clients, one view",
-            href: "/who-we-serve/consultants",
-            image: "/contractors/subco.webp",
-          },
-        ],
-      },
-    ],
-    cta: { label: "Find your use case", href: "/who-we-serve" },
-  },
-  Resources: {
-    sections: [
-      {
-        heading: "Explore",
-        items: [
-          {
-            icon: ScrollText,
-            label: "ZedDocs",
-            desc: "Guides and how-tos",
-            href: "https://docs.zedops.com/",
-            tag: "Knowledge base",
-            external: true,
-          },
-          {
-            icon: BookOpen,
-            label: "Blog",
-            desc: "Notes from the field",
-            href: "/blog",
-            tag: "New posts weekly",
-          },
-          {
-            icon: Map,
-            label: "Product Roadmap",
-            desc: "What’s live and next",
-            href: "/roadmap",
-            tag: "Updated weekly",
-          },
-        ],
-      },
-    ],
-    cta: { label: "See all resources", href: "#" },
-    // Present on every menu in both collections. It was missing here only, which
-    // meant dropdownMenusMep - which spreads this object and adds its own
-    // featured - was a structural superset, and the `as unknown as DropdownMenus`
-    // cast below existed purely to hide that from the compiler. MegaMenu reads
-    // resources.featured unconditionally, so with SITE_FOCUS_MEP_EXECUTION
-    // flipped to false the Resources panel would have thrown on featured.href.
-    featured: {
-      tag: "Guide",
-      title: "Turning daily logs into follow-up work.",
-      readTime: "Read",
-      href: "/blog/daily-logs-that-people-actually-use",
-      image:
-        "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=480&h=320&q=80",
-    },
-  },
-  Company: companyMenu,
-} as const;
+export const dropdownMenus = {
+  Products: products,
+  Solutions: solutions,
+  Resources: resources,
+  Company: company,
+} as const satisfies Record<string, NavMenu>;
 
-/** MEP-focused: same routes; copy highlights actions, modules, and Zed AI. */
-export const dropdownMenusMep = {
-  Platform: platformMenu,
-  Solutions: {
-    sections: [
-      {
-        heading: "Highlights",
-        items: [
-          {
-            icon: Cpu,
-            label: "Zed AI",
-            desc: "Your project copilot",
-            subtitle:
-              "Summaries and drafts from the same tasks, logs, and cost records. No generic chat off your data.",
-            href: "/zed-ai",
-            highlight: true,
-          },
-          {
-            icon: Compass,
-            label: "How we help",
-            desc: "By stage, team and role",
-            subtitle:
-              "MEP execution from programme to punch — pick the path that matches how your teams work.",
-            href: "/how-we-help",
-            highlight: true,
-          },
-        ],
-      },
-      {
-        heading: "By Project Stage",
-        items: [
-          { icon: ClipboardList, label: "Preconstruction", desc: "Estimate and plan", href: "/how-we-help/project-stage#preconstruction" },
-          { icon: HardHat, label: "Construction", desc: "Build and track", href: "/how-we-help/project-stage#construction" },
-          { icon: Building2, label: "Closeout", desc: "Inspect and hand over", href: "/how-we-help/project-stage#closeout" },
-          {
-            icon: Layers,
-            label: "Platform Core",
-            desc: "Setup and admin",
-            href: "/how-we-help/project-stage#platform-core",
-          },
-        ],
-      },
-    ],
-    cta: { label: "All capabilities", href: "/solutions" },
-    featured: {
-      tag: "MEP",
-      title: "Programme to punch, on one project record.",
-      readTime: "How we help",
-      href: "/how-we-help",
-      image: "",
-    },
-  },
-  "Built for you": {
-    sections: [
-      {
-        heading: "By role",
-        items: [
-          {
-            icon: HardHat,
-            label: "General contractors",
-            desc: "Trades, logs and closeout",
-            href: "/who-we-serve/general-contractors",
-            image: "/personas/site-supervisor.jpg",
-          },
-          {
-            icon: ClipboardList,
-            label: "Project managers",
-            desc: "Schedule to punch",
-            href: "/who-we-serve/project-managers",
-            image: "/personas/project-managers.jpg",
-          },
-          {
-            icon: Briefcase,
-            label: "Consultants & CM firms",
-            desc: "Many clients, one view",
-            href: "/who-we-serve/consultants",
-            image: "/contractors/subco.webp",
-          },
-          {
-            icon: Building2,
-            label: "Owners & developers",
-            desc: "Portfolio visibility",
-            href: "/who-we-serve/owners",
-            image: "/personas/company-owner.jpg",
-          },
-        ],
-      },
-    ],
-    cta: { label: "Who we serve", href: "/who-we-serve" },
-  },
-  Resources: {
-    ...dropdownMenusGeneral.Resources,
-    featured: {
-      tag: "Product",
-      title: "How Zed AI stays grounded in your permissions.",
-      readTime: "Overview",
-      href: "/zed-ai",
-      image:
-        "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=480&h=320&q=80",
-    },
-  },
-  Company: companyMenu,
-} as const;
+export type DropdownKey = keyof typeof dropdownMenus;
 
-/**
- * Widen `as const` literal types back to their base types, while leaving icon
- * components alone.
- *
- * The mega-menu data is `as const`, so every string is a literal type. That is
- * what made the two collections incompatible: dropdownMenusMep exists precisely
- * to hold different copy, so `"Your project copilot"` is not assignable
- * to `"Your project copilot"`. The original code resolved that with
- * `as unknown as DropdownMenus`, and because the cast silenced the compiler, a
- * real shape difference slipped through - only the MEP collection had
- * `Resources.featured`, while MegaMenu read it unconditionally. Flipping
- * SITE_FOCUS_MEP_EXECUTION to false would have thrown on `featured.href`.
- *
- * The type is derived from the data rather than hand-written so it cannot drift:
- * a field added to the menus shows up here automatically, and a field *removed*
- * from the data is a compile error at the point of use.
- */
-type Widen<T> = T extends string
-  ? string
-  : T extends number
-    ? number
-    : T extends boolean
-      ? boolean
-      : T extends readonly (infer U)[]
-        ? readonly Widen<U>[]
-        : T extends LucideIcon
-          ? T
-          : T extends object
-            ? { readonly [K in keyof T]: Widen<T[K]> }
-            : T;
-
-export type DropdownMenus = Widen<typeof dropdownMenusGeneral>;
-export type DropdownKey = keyof DropdownMenus;
-
-/**
- * Active mega-menus for the current marketing mode (see `siteFocus.ts`).
- *
- * No cast here. dropdownMenusMep spreads dropdownMenusGeneral.Resources and
- * overrides copy, so the two are structurally compatible and the compiler now
- * proves that on every build. The `as unknown as DropdownMenus` this replaced was
- * hiding a real divergence: MegaMenu read `resources.featured`, which only the
- * MEP collection provided, so the component was typed against a shape it did
- * not have and would have crashed in general mode.
- */
-export const dropdownMenus: DropdownMenus = SITE_FOCUS_MEP_EXECUTION
-  ? dropdownMenusMep
-  : dropdownMenusGeneral;
-
-/** Mobile drawer links: general (full) list preserved for when `SITE_FOCUS_MEP_EXECUTION` is false. */
-export const mobileNavLinksGeneral = [
-  { label: "Estimation & proposals", href: "/platform/module/estimation" },
-  { label: "Materials & procurement", href: "/platform/module/supply-chain" },
-  { label: "Core", href: "/platform/module/core" },
-  { label: "Solutions", href: "/solutions" },
-  { label: "How we help", href: "/how-we-help" },
-  { label: "Zed AI", href: "/zed-ai" },
-  { label: "ZedDocs", href: "https://docs.zedops.com/", external: true as const },
-  { label: "Built for you", href: "/who-we-serve" },
-  { label: "Roadmap", href: "/roadmap" },
-  { label: "About Us", href: "/about" },
-  { label: "Who we serve", href: "/who-we-serve" },
-  { label: "Pricing", href: "/pricing" },
-  { label: "Contact", href: "/contact" },
-] as const;
-
-/** MEP mode: same destinations; order highlights platform first. */
-export const mobileNavLinksMep = [
-  { label: "Estimation & proposals", href: "/platform/module/estimation" },
-  { label: "Materials & procurement", href: "/platform/module/supply-chain" },
-  { label: "Core", href: "/platform/module/core" },
-  { label: "Solutions", href: "/solutions" },
-  { label: "Zed AI", href: "/zed-ai" },
-  { label: "How we help", href: "/how-we-help" },
-  { label: "Built for you (MEP & roles)", href: "/who-we-serve" },
-  { label: "ZedDocs", href: "https://docs.zedops.com/", external: true as const },
-  { label: "Roadmap", href: "/roadmap" },
-  { label: "About Us", href: "/about" },
-  { label: "Who we serve", href: "/who-we-serve" },
-  { label: "Pricing", href: "/pricing" },
-  { label: "Contact", href: "/contact" },
-] as const;
-
-export const mobileNavLinks = (
-  SITE_FOCUS_MEP_EXECUTION ? mobileNavLinksMep : mobileNavLinksGeneral
-).filter((link) => !(HIDE_PRICING && link.href === "/pricing"));
+/** Items that are ready to show. */
+export const visibleItems = (section: NavSection): readonly NavItem[] => section.items.filter((item) => !item.hidden);

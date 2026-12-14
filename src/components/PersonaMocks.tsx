@@ -239,7 +239,7 @@ export function PersonaFeatureMock({ scenario }: { scenario: PersonaMockScenario
             <div className="space-y-2 border-t border-gray-100 pt-3">
               {[
                 { t: "Budget revision", st: "Routed for approval", dot: "bg-blue-400" },
-                { t: "Change order #14", st: "$240k pending", dot: "bg-brand-orange" },
+                { t: "Budget revision #14", st: "$240k pending", dot: "bg-brand-orange" },
                 { t: "Payment request", st: "Due Friday", dot: "bg-green-500" },
                 { t: "Direct vs indirect", st: "Cost types mapped", dot: "bg-gray-300" },
               ].map((row) => (

@@ -4,6 +4,7 @@ import { AlertCircle, ArrowRight, Loader2 } from "lucide-react";
 import { t } from "@/i18n";
 import { contact } from "@/data/contact";
 import { LeadError, submitLead, type LeadFields, type LeadForm } from "@/lib/leads";
+import { trackEvent } from "@/lib/analytics";
 
 type Status = "idle" | "sending" | "sent" | "error";
 
@@ -11,26 +12,39 @@ type Status = "idle" | "sending" | "sent" | "error";
  * Shared submit logic for every lead form: sending state, a real error when the save fails,
  * and the anti-bot bits (fill-time clock + hidden honeypot) the server checks.
  */
-export function useLeadForm(form: LeadForm) {
+export function useLeadForm(form: LeadForm, context: { suite?: string; campaign?: string } = {}) {
   const startedAt = useRef(Date.now());
+  const started = useRef(false);
   const honeypot = useRef<HTMLInputElement>(null);
   const [status, setStatus] = useState<Status>("idle");
   const [error, setError] = useState("");
+  const base = { form_type: form, product_suite: context.suite, campaign_name: context.campaign };
+
+  /** Attach as the form's onFocus: reports `lead_form_started` once per form mount. */
+  const markStarted = () => {
+    if (started.current) return;
+    started.current = true;
+    trackEvent("lead_form_started", base);
+  };
 
   const submit = async (fields: LeadFields) => {
-    if (status === "sending") return;
+    if (status === "sending" || status === "sent") return;
     setStatus("sending");
     setError("");
     try {
       await submitLead(form, fields, { startedAt: startedAt.current, honeypot: honeypot.current?.value });
       setStatus("sent");
+      // Sent once per successful save: the status guard above stops a second submit.
+      // Country is a select value, never free text; nothing personal reaches GA4.
+      trackEvent("generate_lead", { ...base, product_suite: context.suite ?? fields.productInterest?.join(","), country: fields.country });
     } catch (err) {
       setError(err instanceof LeadError ? t(err.message) : t("Something went wrong. Please try again."));
       setStatus("error");
+      trackEvent("lead_form_error", { ...base, error_type: err instanceof LeadError ? err.kind : "server" });
     }
   };
 
-  return { status, error, submit, sending: status === "sending", sent: status === "sent", honeypot };
+  return { status, error, submit, markStarted, sending: status === "sending", sent: status === "sent", honeypot };
 }
 
 /** Off-screen field real people never see or fill. Bots that fill every input get dropped. */

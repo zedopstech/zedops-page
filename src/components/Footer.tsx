@@ -7,27 +7,36 @@ import LanguageToggle from "./LanguageToggle";
 import { useI18n } from "@/i18n";
 
 const footerLinks: Record<string, { label: string; href: string | null }[]> = {
-  Product: [
-    { label: "Estimation", href: "/platform/module/estimation" },
-    { label: "Planning", href: "/platform/module/planning-execution" },
-    { label: "Materials", href: "/platform/module/supply-chain" },
-    { label: "Daily logs", href: "/platform/module/daily-intelligence" },
-    { label: "Budget & cost", href: "/platform/module/finance" },
+  Products: [
+    { label: "Zed-PC Pre-Construction", href: "/products/pre-construction" },
+    { label: "Zed-SC Supply Chain", href: "/products/supply-chain" },
+    { label: "Zed-SE Site Execution", href: "/products/site-execution" },
+    { label: "Zed-FC Financial Control", href: "/products/financial-control" },
+    { label: "ZedOps Enterprise", href: "/products/enterprise" },
     { label: "Zed AI", href: "/zed-ai" },
+    { label: "All modules", href: "/solutions" },
   ],
   Solutions: [
     { label: "How we help", href: "/how-we-help" },
+    { label: "By company", href: "/how-we-help/company" },
+    { label: "By department", href: "/how-we-help/team" },
+    { label: "By role", href: "/how-we-help/role" },
     { label: "By project stage", href: "/how-we-help/project-stage" },
-    { label: "Built for you", href: "/who-we-serve" },
-    { label: "All modules", href: "/solutions" },
+    { label: "Who we serve", href: "/who-we-serve" },
+  ],
+  Resources: [
+    { label: "Blog", href: "/blog" },
+    { label: "Knowledge base", href: "https://docs.zedops.com/" },
+    { label: "Product roadmap", href: "/roadmap" },
+    { label: "Early access programme", href: "/early-access" },
   ],
   Company: [
     { label: "About", href: "/about" },
-    { label: "Security", href: "/security" },
-    { label: "Blog", href: "/blog" },
-    { label: "Documentation", href: "https://docs.zedops.com/" },
-    { label: "Careers", href: "mailto:careers@zedops.com" },
+    { label: "Security & compliance", href: "/security" },
+    { label: "Book a demo", href: "/demo" },
+    { label: "Contact sales", href: "/contact?topic=sales" },
     { label: "Contact", href: "/contact" },
+    { label: "Careers", href: "mailto:careers@zedops.com" },
   ],
   Legal: [
     { label: "Privacy", href: "/privacy" },
@@ -60,10 +69,10 @@ export default function Footer() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-12 py-12 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,2fr)] lg:pb-16">
+        <div className="grid grid-cols-1 gap-12 py-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,2.4fr)] lg:pb-16">
           <div className="max-w-sm">
             <p className="text-[15px] leading-[1.65] text-white/70">
-              {t("The execution platform for MEP and construction teams. Estimate, plan, build and hand over from one project record, with Zed AI working on the same data.")}
+              {t("The modular construction management platform for MEP and EPC contractors. Estimate, procure, execute and control from one project record, with Zed AI working on the same data.")}
             </p>
             <div className="mt-8 grid gap-6 sm:grid-cols-2">
               {offices.map((o) => (
@@ -80,7 +89,7 @@ export default function Footer() {
               <LocalA href={`mailto:${contact.email}`} className="block text-white/80 transition-colors hover:text-white">{contact.email}</LocalA>
             </div>
           </div>
-          <div className="grid grid-cols-2 gap-8 sm:grid-cols-4">
+          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 xl:grid-cols-5">
             {Object.entries(footerLinks).map(([category, links]) => (
               <div key={category}>
                 {/* h2 for the same reason as the section headings above: an h4

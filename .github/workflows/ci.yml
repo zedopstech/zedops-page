@@ -71,3 +71,6 @@ jobs:
             echo "::error::404.html missing - unknown paths would return a soft 200"
             exit 1
           }
+
+      - name: Check internal links
+        run: npm run check:links
