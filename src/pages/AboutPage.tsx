@@ -411,9 +411,9 @@ export default function AboutPage() {
         <ModuleClosingCta
           isMobile={isMobile}
           id="about-cta"
-          title={<>{t("Help shape ZedOps.")} <span className="text-white/55">{t("Join early access.")}</span></>}
+          title={<>{t("Help shape ZedOps.")}</>}
           body={t("We are building ZedOps with a small group of contractors. Bring one live project and help decide what comes next.")}
-          primary={{ label: t("Request early access"), href: "/early-access" }}
+          primary={{ label: t("Get started"), href: "/early-access" }}
           secondary={{ label: t("Talk to us"), href: "/contact" }}
           secondaryIcon={Mail}
         />

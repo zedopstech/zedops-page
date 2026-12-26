@@ -52,7 +52,7 @@ export default function HeroPreview() {
                 {t("Estimates, schedules, materials, site work, quality and cost stay connected, so every team works from the same facts and Zed AI shows what to fix next.")}
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-3">
-                <TicketButton href="/early-access">{t("Request early access")}</TicketButton>
+                <TicketButton href="/early-access">{t("Get started")}</TicketButton>
                 <GhostButton href="/contact?topic=demo" icon={CalendarDays}>
                   {t("Book a demo")}
                 </GhostButton>

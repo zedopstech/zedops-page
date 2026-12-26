@@ -78,7 +78,7 @@ export default function GCPage() {
       challenges={challenges}
       featuresHeading="How ZedOps matches how you run work."
       features={features}
-      earlyAccessLabel="Request early access for your team"
+      earlyAccessLabel="Get started with your team"
     />
   );
 }

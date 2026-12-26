@@ -33,7 +33,7 @@ We do not sell personal data.`,
   },
   {
     title: "4. How we use it",
-    body: `• To reply to enquiries and early-access applications
+    body: `• To reply to enquiries
 • To provide, secure and support the platform
 • To improve the product, using aggregated usage data
 • To send product updates, which you can opt out of at any time

@@ -47,7 +47,7 @@ const SECTIONS = [
   [/^\/security/, "Security"],
   [/^\/roadmap/, "Roadmap"],
   [/^\/about/, "About"],
-  [/^\/early-access/, "Early access"],
+  [/^\/early-access/, "Get started"],
   [/^\/contact/, "Contact"],
   [/^\/(privacy|terms)/, "Legal"],
 ];

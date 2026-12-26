@@ -78,7 +78,7 @@ export default function ConsultantsPage() {
       challenges={challenges}
       featuresHeading="Infrastructure for multi-client delivery."
       features={features}
-      earlyAccessLabel="Request early access for your firm"
+      earlyAccessLabel="Get started with your firm"
     />
   );
 }

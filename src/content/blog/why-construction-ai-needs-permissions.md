@@ -64,4 +64,4 @@ If you are introducing AI to a project team, start with a few specific jobs rath
 2. List open snags by trade and area before a walk-through.
 3. Draft a reply to an RFI using the related drawings and correspondence.
 
-Once the team trusts the answers on those, they will find their own uses. Zed AI is currently in early access. [Request access](/early-access) if you want to try it on a live project, or read how to set up the [roles it depends on](/blog/roles-and-permissions-guide).
+Once the team trusts the answers on those, they will find their own uses. [Get in touch](/early-access) if you want to try it on a live project, or read how to set up the [roles it depends on](/blog/roles-and-permissions-guide).
