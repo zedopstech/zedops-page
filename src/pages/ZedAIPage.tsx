@@ -190,7 +190,7 @@ export default function ZedAIPage() {
           subtitle={t("Insights, drafts, reports and actions from your ZedOps project data, grounded in what each person is allowed to see.")}
         >
           <div className="flex flex-wrap gap-3">
-            <TicketButton href="/early-access">{t("Request early access")}</TicketButton>
+            <TicketButton href="/early-access">{t("Get started")}</TicketButton>
             <GhostButton href="#how-it-works" icon={ArrowRight}>
               {t("See how it works")}
             </GhostButton>
@@ -344,7 +344,7 @@ export default function ZedAIPage() {
           id="zai-cta"
           title={<>{t("Your project has the data.")} <span className="text-white/55">{t("Zed AI puts it to work.")}</span></>}
           body={t("See Zed AI on your own schedule, logs and punch list. We’ll walk you through it.")}
-          primary={{ label: "Request early access", href: "/early-access" }}
+          primary={{ label: "Get started", href: "/early-access" }}
         />
       </main>
       <Footer />

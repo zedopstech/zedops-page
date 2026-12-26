@@ -19,18 +19,18 @@ const countries = ["United Arab Emirates", "Saudi Arabia", "Qatar", "Kuwait", "B
 const perks = [
   { icon: Users, title: "Onboarding with our team", body: "We set up your first project with you, not a help article." },
   { icon: Zap, title: "New features every week", body: "Early customers see improvements land weekly, often from their own feedback." },
-  { icon: Rocket, title: "Founding-customer pricing", body: "Early teams keep founding rates after public launch." },
+  { icon: Rocket, title: "Pricing for your team", body: "Tell us your team size and what you need, and we will send you a price." },
 ];
 
 const steps = [
-  { title: "Apply", body: "Tell us about your team and projects. It takes two minutes." },
+  { title: "Tell us about your job", body: "Tell us about your team and projects. It takes two minutes." },
   { title: "Short call", body: "We walk through your workflows and agree a first project." },
   { title: "Go live", body: "We set up your workspace and get your first job running." },
 ];
 
 const faqs = [
-  { q: "What happens after I apply?", a: "We read every application and reply within one business day. If there is a fit, we suggest a short call about your projects." },
-  { q: "Is there a cost?", a: "We agree terms on the call, based on your team size and how you plan to use ZedOps. Early teams get founding-customer pricing." },
+  { q: "What happens after I send the form?", a: "We read every message and reply within one business day. If there is a fit, we suggest a short call about your projects." },
+  { q: "Is there a cost?", a: "We agree terms on the call, based on your team size and how you plan to use ZedOps." },
   { q: "Who is a good fit?", a: "Contractors with live projects who want estimates, programmes, materials, site logs and cost in one place, and who are happy to share feedback." },
   { q: "How long does onboarding take?", a: "We agree a first project on the call and set it up with you. You can start with one job and add more when you are ready." },
   { q: "Can our IT team review security first?", a: "Yes. We share our architecture and controls, and walk your IT or procurement team through them before you start." },
@@ -65,8 +65,8 @@ export default function EarlyAccessPage() {
   const { t } = useI18n();
   const isMobile = useIsMobile();
   useSEO({
-    title: "Request Early Access – ZedOps",
-    description: "Apply for early access to ZedOps. Onboarding with our team, weekly releases and founding-customer pricing for construction and MEP teams.",
+    title: "Get started – ZedOps",
+    description: "Get started with ZedOps. Onboarding with our team and weekly releases for construction and MEP teams.",
     // The visible FAQ answers are mirrored here, so the markup can never drift from the page.
     jsonLd: {
       "@context": "https://schema.org",
@@ -96,10 +96,10 @@ export default function EarlyAccessPage() {
       <Navbar />
       <main id="main">
         <PageHero
-          pill={t("Early access")}
+          pill={t("Get started")}
           PillIcon={Rocket}
           title={<>{t("Run your next project on ZedOps.")} <Muted>{t("With our team beside you.")}</Muted></>}
-          subtitle={t("We are onboarding a small number of contractors. Tell us about your projects and we will be in touch within one business day.")}
+          subtitle={t("ZedOps is available now for MEP and construction contractors. Tell us about your projects and we will be in touch within one business day.")}
         />
 
         <Section tone="mist" labelledBy="ea-form-title">
@@ -133,14 +133,14 @@ export default function EarlyAccessPage() {
               {lead.sent ? (
                 <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} className="flex min-h-[460px] flex-col items-start justify-center">
                   <CheckCircle2 size={36} className="text-[#1D9A5B]" aria-hidden />
-                  <h2 className="mt-5 text-[28px] font-medium tracking-[-0.03em] text-brand-navy">{t("You’re on the list.")}</h2>
+                  <h2 className="mt-5 text-[28px] font-medium tracking-[-0.03em] text-brand-navy">{t("Thanks, we have your details.")}</h2>
                   <p className="mt-2 max-w-sm text-[16px] leading-[1.6] text-[#5E6C84]">{t("Thanks, {name}. We’ll email {email} within one business day to arrange a call.").replace("{name}", form.name.split(" ")[0] || t("there")).replace("{email}", form.email || t("you"))}</p>
                   <LocalA href="/" className="mt-8 inline-flex items-center gap-1.5 text-[15px] font-medium text-brand-navy">{t("Back to home")} <ArrowRight size={15} aria-hidden /></LocalA>
                 </motion.div>
               ) : (
                 <form onSubmit={onSubmit} aria-labelledby="ea-form-title" className="relative">
                   <Honeypot inputRef={lead.honeypot} />
-                  <h2 id="ea-form-title" className="text-[22px] font-medium tracking-[-0.025em] text-brand-navy">{t("Apply for early access")}</h2>
+                  <h2 id="ea-form-title" className="text-[22px] font-medium tracking-[-0.025em] text-brand-navy">{t("Get started with ZedOps")}</h2>
                   <div className="mt-6 grid gap-5 sm:grid-cols-2">
                     <label className="text-[13px] text-[#5E6C84]">{t("Full name")}
                       <input name="name" required value={form.name} onChange={onChange} placeholder={t("Your name")} className={field} autoComplete="name" />
@@ -174,9 +174,9 @@ export default function EarlyAccessPage() {
                     </label>
                   </div>
                   <FormError message={lead.error} />
-                  <SubmitButton sending={lead.sending}>{t("Apply for early access")}</SubmitButton>
+                  <SubmitButton sending={lead.sending}>{t("Get started with ZedOps")}</SubmitButton>
                   <p className="mt-4 text-[13px] text-[#5F6B80]">
-                    {t("We use your details only to respond to your application. See our")} <LocalA href="/privacy" className="underline underline-offset-2 hover:text-brand-navy">{t("privacy policy")}</LocalA>.
+                    {t("We use your details only to reply to you. See our")} <LocalA href="/privacy" className="underline underline-offset-2 hover:text-brand-navy">{t("privacy policy")}</LocalA>.
                   </p>
                 </form>
               )}

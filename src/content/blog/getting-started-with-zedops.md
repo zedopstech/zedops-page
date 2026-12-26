@@ -70,4 +70,4 @@ You are not aiming for perfection. A successful first month usually means:
 - The PM runs the weekly progress meeting from the project dashboard.
 - Nobody is keeping a parallel spreadsheet "just in case".
 
-If you want help planning your first project, [request early access](/early-access) and we'll set it up with you. For who should see what on that project, read [Setting up roles for your team, your subcontractors and your client](/blog/roles-and-permissions-guide).
+If you want help planning your first project, [get in touch](/early-access) and we'll set it up with you. For who should see what on that project, read [Setting up roles for your team, your subcontractors and your client](/blog/roles-and-permissions-guide).

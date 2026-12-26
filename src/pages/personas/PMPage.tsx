@@ -78,7 +78,7 @@ export default function PMPage() {
       challenges={challenges}
       featuresHeading="Tools that match a PM’s actual week."
       features={features}
-      earlyAccessLabel="Request early access for your team"
+      earlyAccessLabel="Get started with your team"
     />
   );
 }

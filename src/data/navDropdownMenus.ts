@@ -165,7 +165,7 @@ const companyMenu = {
         },
         {
           icon: Sparkles,
-          label: "Early access",
+          label: "Get started",
           desc: "Get a guided walkthrough",
           href: "/early-access",
         },

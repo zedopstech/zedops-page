@@ -115,7 +115,7 @@ export default function ContactPage() {
               </div>
               <p className="mt-8 text-[14px] leading-[1.6] text-[#616D82]">
                 {t("Ready to try it on a live job?")}{" "}
-                <LocalA href="/early-access" className="font-medium text-brand-navy underline underline-offset-4 hover:text-brand-orange">{t("Request early access")}</LocalA>.
+                <LocalA href="/early-access" className="font-medium text-brand-navy underline underline-offset-4 hover:text-brand-orange">{t("Get started")}</LocalA>.
               </p>
             </div>
 

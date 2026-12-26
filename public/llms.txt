@@ -6,8 +6,8 @@
 > attention and decide what to do next.
 
 ZedOps is aimed at MEP contractors, general contractors, owners and developers,
-project managers, and consultants running live construction work. Early access is
-by application.
+project managers, and consultants running live construction work. ZedOps is
+available now.
 
 ## Languages
 
@@ -53,7 +53,7 @@ example https://zedops.com/ar/platform/module/finance/. Blog posts are English o
 
 ## Contact
 
-- [Request early access](https://zedops.com/early-access/)
+- [Get started](https://zedops.com/early-access/)
 - [Contact](https://zedops.com/contact/)
 - [Privacy policy](https://zedops.com/privacy/)
 - [Terms of use](https://zedops.com/terms/)

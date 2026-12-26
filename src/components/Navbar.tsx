@@ -82,7 +82,7 @@ export default function Navbar() {
           href="/early-access"
           className="ms-3 inline-flex shrink-0 items-center gap-1 font-semibold text-white hover:text-[#FFB37F]"
         >
-          {t("Get access")} <ArrowRight size={13} aria-hidden />
+          {t("Get started")} <ArrowRight size={13} aria-hidden />
         </LocalA>
       </div>
 

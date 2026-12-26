@@ -42,7 +42,7 @@ export default function MobileAppPreview() {
             id="dp-mobile"
             title={<>{t("The site team, ")}<Highlight>{t("in their pocket.")}</Highlight></>}
             body={t("The ZedOps mobile app for iOS and Android puts the same project record in your crews' hands: log, inspect, check in and approve from the site.")}
-            cta={<TicketButton href="/early-access">{t("Request early access")}</TicketButton>}
+            cta={<TicketButton href="/early-access">{t("Get started")}</TicketButton>}
           />
         </motion.div>
       </div>

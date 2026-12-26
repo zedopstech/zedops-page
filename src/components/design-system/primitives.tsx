@@ -281,14 +281,14 @@ export function DemoPlaceholder({ title }: { title: string }) {
         {title}
       </p>
       <p className="max-w-[38ch] text-[14px] leading-[1.5] text-white/55">
-        Walkthrough video in production. Request early access and we will show you
+        Walkthrough video in production. Get in touch and we will show you
         the live product instead.
       </p>
       <LocalA
         href="/early-access"
         className="mt-1 rounded-[4px] bg-brand-orange px-4 py-2 text-[13px] font-semibold text-white transition hover:bg-brand-orange-soft"
       >
-        Request early access
+        Get started
       </LocalA>
     </div>
   );

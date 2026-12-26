@@ -33,13 +33,6 @@ const columns: Column[] = [
       { title: "Inventory valuation", desc: "Valuation ledger, revaluation and write-downs." },
       { title: "Smart alerts & forecasts", desc: "Budget alerts, material demand and stock-out risk." },
       { title: "Multi-currency finance", desc: "Exchange-rate policy, advances, invoices and retention." },
-    ],
-  },
-  {
-    label: "Early access",
-    note: "Invite only",
-    dot: "bg-brand-orange",
-    items: [
       { title: "Zed AI copilot", desc: "Seven specialists that answer from project data." },
       { title: "Zed AI drafts & approvals", desc: "Requests, tasks and snags drafted for your approval." },
       { title: "Scheduled AI briefs", desc: "Recurring summaries delivered to your team." },
@@ -80,7 +73,7 @@ export default function RoadmapPage() {
   const lead = useLeadForm("roadmap");
   useSEO({
     title: "Roadmap – ZedOps",
-    description: "What is live on ZedOps, what is in early access, and what is coming next. Updated as features ship.",
+    description: "What is live on ZedOps and what is coming next. Updated as features ship.",
   });
 
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
@@ -105,7 +98,7 @@ export default function RoadmapPage() {
         />
 
         <Section label={t("Roadmap")}>
-          <div className="grid gap-px bg-[#E8ECF2] sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-px bg-[#E8ECF2] sm:grid-cols-2 lg:grid-cols-3">
             {columns.map((col, ci) => (
               <motion.div key={col.label} {...scrollMotionProps(isMobile, { y: 16, duration: 0.45, delay: ci * 0.06 })} className="bg-white">
                 <div className="flex items-center justify-between border-b border-[#E8ECF2] px-6 py-5">

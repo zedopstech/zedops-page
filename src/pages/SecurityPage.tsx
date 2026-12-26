@@ -137,7 +137,7 @@ export default function SecurityPage() {
           title={<>{t("Have security questions?")} <span className="text-white/55">{t("Let’s talk them through.")}</span></>}
           body="We will walk your IT or security team through our architecture, controls, hosting and roadmap."
           primary={{ label: "Talk to our team", href: "/contact?topic=security" }}
-          secondary={{ label: "Request early access", href: "/early-access" }}
+          secondary={{ label: "Get started", href: "/early-access" }}
         />
       </main>
       <Footer />
